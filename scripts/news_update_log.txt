@@ -10126,3 +10126,38 @@ Call log:
 [2026-11-29 09:08:20]   Injected 769 items into index.html
 [2026-11-29 09:08:21] News update complete
 [2026-11-29 09:08:21] ==================================================
+[2026-11-30 09:03:40] ==================================================
+[2026-11-30 09:03:40] News update started
+[2026-11-30 09:03:40] Cache: 1050 existing items
+[2026-11-30 09:03:41] Fetching PTA official [新闻稿] …
+[2026-11-30 09:03:47]   PTA official [新闻稿]: 32 items found
+[2026-11-30 09:03:47] Fetching PTA official [新闻/更新] …
+[2026-11-30 09:03:52]   PTA official [新闻/更新]: 0 items found
+[2026-11-30 09:03:52] Fetching PTA official [公告] …
+[2026-11-30 09:03:58]   PTA official [公告]: 0 items found
+[2026-11-30 09:03:59] Fetching Google News [PTA] …
+[2026-11-30 09:04:00]   Google News [PTA]: 22 items found（取最新 20 条）
+[2026-11-30 09:04:00]     非目标来源已跳过：PhoneWorld×5、UrduPoint×5、Investify×2、The Express Tribune×2、Bloom Pakistan×2、WE News English×2、Pkrevenue.com×2、Arab News PK×1
+[2026-11-30 09:04:01] Fetching Google News [SBP] …
+[2026-11-30 09:04:02]   Google News [SBP]: 7 items found（取最新 7 条）
+[2026-11-30 09:04:02]     非目标来源已跳过：Investify×4、UrduPoint×3、The Express Tribune×3、Mettis Global×2、Profit by Pakistan Today×2、Pakistan Observer×2、Geo News×1、The Nation (Pakistan )×1
+[2026-11-30 09:04:03] Fetching ProPakistani via WP REST API …
+[2026-11-30 09:04:09]   ProPakistani: 3 items found
+[2026-11-30 09:04:10] Fetching Dawn RSS …
+[2026-11-30 09:04:11]   Dawn: 0 items found
+[2026-11-30 09:04:12] Fetching Business Recorder RSS …
+[2026-11-30 09:04:13]   Business Recorder: 1 items found
+[2026-11-30 09:04:14] Fetching TechJuice via WP REST API …
+[2026-11-30 09:04:19]   TechJuice: 3 items found
+[2026-11-30 09:04:20] New items: 16
+[2026-11-30 09:04:20]   同日同标题去重: 16 → 2 条（省下 14 次摘要调用）
+[2026-11-30 09:04:20]   Summarising: PTA Confirms Full Restoration of SMW5 Submarine Cable; Internet Servic …
+[2026-11-30 09:04:23]   Summarising: Telenor to Merge into Ufone as PTA Clears Deal, Court Approval Pending …
+[2026-11-30 09:04:33]     ! 日期不符：原标 2026-11-28，原文为 2026-04-22 → 以原文为准
+[2026-11-30 09:04:33]     ! 早于 2026-08-01，丢弃
+[2026-11-30 09:04:33]   按原文日期丢弃过期条目 1 条
+[2026-11-30 09:04:33] Cache saved: 1051 total items
+[2026-11-30 09:04:33]   Cross-source dedup: tagged 1 duplicate-event item(s) with dup_of
+[2026-11-30 09:04:34]   Injected 769 items into index.html
+[2026-11-30 09:04:34] News update complete
+[2026-11-30 09:04:34] ==================================================

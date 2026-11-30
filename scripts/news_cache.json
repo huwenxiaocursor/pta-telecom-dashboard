@@ -1,11 +1,20 @@
 [
   {
+    "source": "PTA",
+    "title": "PTA Confirms Full Restoration of SMW5 Submarine Cable; Internet Services Return to Normal Across Pakistan",
+    "url": "https://www.pta.gov.pk/category/pta-confirms-full-restoration-of-smw5-submarine-cable;-internet-services-return-to-normal-across-pakistan-1149612371-2026-11-30",
+    "date": "2026-11-28",
+    "summary_zh": "巴基斯坦电信管理局（PTA）于2026年11月28日在伊斯兰堡确认，【SEA-ME-WE 5（SMW5）国际海底光缆系统】在完成故障修复后已成功恢复，光缆现已全面投入运行，全国互联网服务恢复至正常运营容量。此次恢复由【Transworld Associates（TWA）与国际SMW5联盟】快速协调完成，技术团队昼夜作业排除故障、恢复连接；故障期间通过其他国际链路临时改道疏导流量，以【最大限度减少服务中断】。PTA方面由传播总监Zaib Un Nisa发布上述信息。",
+    "importance": "中"
+  },
+  {
     "source": "TechJuice",
     "title": "PTA Confirms Restoration of the SMW5 Submarine Cable, Internet Back to Normal",
     "url": "https://www.techjuice.pk/pta-confirms-restoration-of-the-smw5-submarine-cable-internet-back-to-normal/",
     "date": "2026-11-28",
     "summary_zh": "巴基斯坦电信管理局（PTA）于11月28日（周六）在伊斯兰堡发表声明，确认【SMW5海底光缆已全面恢复运行】，巴基斯坦全国互联网服务已恢复至正常容量。该故障发生在距巴基斯坦海岸约【11公里处】，运营卡拉奇登陆站的Transworld Associates与国际SEA-ME-WE 5财团合作完成修复，PTA称技术团队昼夜作业、双方协调紧密。故障期间各运营商将流量切换至其他国际链路，但这些路由备用容量有限，用户在高峰时段遭遇网速变慢、响应延迟及偶发断连。Transworld在11月18日通知后曾给出【12月6日为暂定修复日期】，实际恢复提前8天完成。SMW5是连接巴基斯坦的七条海底光缆之一，全长约2万公里，自新加坡延伸至法国，连接包括巴基斯坦在内的19个国家。这是该光缆2026年内第二次中断，此前一次于7月1日被发现、7月3日修复。",
-    "importance": "中"
+    "importance": "中",
+    "dup_of": "https://www.pta.gov.pk/category/pta-confirms-full-restoration-of-smw5-submarine-cable;-internet-services-return-to-normal-across-pakistan-1149612371-2026-11-30"
   },
   {
     "source": "TechJuice",
