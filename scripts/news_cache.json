@@ -1,5 +1,111 @@
 [
   {
+    "source": "PTA",
+    "title": "Chairman PTA Meets China Mobile Chairman to Discuss 5G Advancement and Pakistan’s Digital Transformation",
+    "url": "https://www.pta.gov.pk/category/chairman-pta-meets-china-mobile-chairman-to-discuss-5g-advancement-and-pakistan%E2%80%99s-digital-transformation-489316144-2026-12-07",
+    "date": "2026-12-04",
+    "summary_zh": "2026年12月4日，伊斯兰堡：巴基斯坦电信管理局（PTA）主席、退役少将Hafeez Ur Rehman（HI (M) SI）会见了中国移动董事长陈忠岳，Zong管理层陪同。双方讨论了巴基斯坦电信业现状及加速数字化转型的机遇，重点涉及技术创新、【加快5G部署】、提升4G网络质量，以及包括网络光纤化在内的数字基础设施现代化与扩建。陈忠岳赞赏PTA的进步性监管举措，并重申中国移动将凭借其在通信、算力和人工智能领域的全球经验支持巴基斯坦的数字雄心。双方强调【可预测、投资友好且竞争性的监管环境】的重要性，并呼吁加强监管机构与产业协作，以改善网络质量、扩大数字包容、提升欠发达地区和【中巴经济走廊经济特区】的连通性，释放巴数字与经济增长新机遇。",
+    "importance": "中"
+  },
+  {
+    "source": "Dawn",
+    "title": "PTA announces maintenance of undersea internet cable system from Dec 8",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE45ZUlDQTJ3SEdkQlIyQ1FjaHRfTVp3OXF1bDJxZ09FelNoZjNuWldFdlpoNy1nLUlQRFVkQ3N4WFJuOXBIOVJoUA?oc=5",
+    "date": "2026-12-07",
+    "summary_zh": "【巴基斯坦电信管理局（PTA）】宣布，将从【12月8日起】对海底互联网光缆系统进行维护。该消息由PTA对外发布，涉及海底光缆这一国际互联网带宽的关键基础设施。正文未披露维护的具体范围、持续时间、涉及的具体光缆系统名称，也未说明维护期间是否会影响用户上网速度或带宽容量，PTA未就维护原因及对互联网服务的影响作出进一步表态。",
+    "importance": "中"
+  },
+  {
+    "source": "TechJuice",
+    "title": "PTA Drafts Rules to Bring Foreign Travel eSIMs Under Control",
+    "url": "https://www.techjuice.pk/pta-drafts-rules-to-bring-foreign-travel-esims-under-control/",
+    "date": "2026-12-07",
+    "summary_zh": "巴基斯坦电信管理局（PTA）已着手制定新规，将境外旅行eSIM纳入监管，原因是其在境内使用日益增多，对手机注册制度构成挑战。根据草案，提供境外旅行eSIM的公司须向该局注册；官员表示，提案还包括将六个月内累计使用【满90天及以上】视为永久漫游，用户若无法证明属真实的临时漫游，连接将被暂停。多个品牌的境外数据eSIM在网上以【250至1000卢比】的价格出售，可让用户在未经PTA批准的手机上上网。该局称此类服务依据国际漫游协议提供，但用户总数难以估算，并提及对网络欺诈、数据窃取及用户身份识别问题的担忧。官员称，由于缺乏有效机制追究提供商责任，监管行动已属必要，新规旨在将境外eSIM使用纳入法律框架并强化手机注册制度。",
+    "importance": "中"
+  },
+  {
+    "source": "ProPakistani",
+    "title": "PTA Proposes Rs. 2.50 Per Minute Cap on National Roaming Calls",
+    "url": "https://propakistani.pk/2026/12/07/pta-proposes-rs-2-50-per-minute-cap-on-national-roaming-calls/",
+    "date": "2026-12-07",
+    "summary_zh": "巴基斯坦电信管理局（PTA）于12月3日发布《高速公路、干线公路及USF项目漫游商业条款》咨询文件，提议对国内漫游的运营商间批发价设定上限：【语音每分钟2.50卢比、短信每条2卢比、数据每MB 3卢比】，并要求运营商及其他利益相关方于【2026年12月17日】前提交意见。该上限适用于网内与网外通话及短信，属运营商间批发封顶价而非用户零售价，运营商仍可自行商谈商业协议但不得突破限额。PTA还建议各运营商在上述指定区域实现【90%覆盖率基准】。文件依据2015年电信政策、移动牌照条件及2025年移动资费条例，要求具有显著市场力量的运营商公平无歧视提供漫游；USF项目补贴协议已要求服务商具备漫游所需软硬件并与至少一家申请方按成本价共享网络。USF称其国家公路与高速公路项目已覆盖【1802.92公里】无服务路段。",
+    "importance": "高"
+  },
+  {
+    "source": "TechJuice",
+    "title": "PTA Pushes for New USF Tower to Fix Weak Signals in Attock",
+    "url": "https://www.techjuice.pk/pta-pushes-for-new-usf-tower-to-fix-weak-signals-in-attock/",
+    "date": "2026-12-07",
+    "summary_zh": "巴基斯坦电信管理局（PTA）正推动在【USF基金框架下新增一座移动基站】，以覆盖阿托克县帕里村并改善当地网络覆盖与质量。官方文件称，由于该村远离现有电信站点，所有移动运营商在此覆盖均较弱。此前，平迪盖布乡多克阿万、尼卡图特路及周边地区持续出现信号差和通话失败投诉。2026年11月7日，PTA官员与移动运营商代表联合勘察发现，勘察区域内共有【5座提供LTE（4G）服务的运营基站】，地形起伏、海拔差异和居民点分散是覆盖改善的主要障碍。PTA表示，在人口稀疏地区为每户单独提供服务在技术上不可行、商业上也不划算。PTA还披露，Nayatel近期已沿相关路线铺设光缆，并已通知其扩展固话服务以缓解互联网覆盖问题。PTA同时强调现有站点需【不间断供电】，指出偏远地区存在电池、燃料及设备被盗问题，电池组被盗事件已向平迪盖布警察局报案并立案，PTA已请求县政府和警方协助追回被盗设备。",
+    "importance": "中"
+  },
+  {
+    "source": "TechJuice",
+    "title": "Tower Equipment Thefts Weaken Mobile Service in Pindi Gheb",
+    "url": "https://www.techjuice.pk/tower-equipment-thefts-weaken-mobile-service-in-pindi-gheb/",
+    "date": "2026-12-07",
+    "summary_zh": "巴基斯坦电信管理局（PTA）已请求当地警方和区政府协助，制止阿托克县平迪盖布乡电信站点频发的设备盗窃问题。被盗物品包括电池组、柴油及其他设备，导致相关区域移动服务中断，且因设备无法立即更换而影响服务连续性。此事因多克阿万、尼卡图特路及附近居民投诉信号差而曝光。【2026年11月7日】，PTA官员与Jazz、Zong、Telenor/Ufone代表开展联合调查，核实周边【5个提供4G服务的运营基站】，并认定设备盗窃是影响连接不中断的因素之一。PTA表示，基站电池组被盗已向平迪盖布警察局报案并登记【第一信息报告（FIR）】，要求区政府和警方尽快立案并追回被盗设备，同时强调现有站点须保持电池等备用电源全天候可用，并将持续监测站点运行状况。",
+    "importance": "中"
+  },
+  {
+    "source": "TechJuice",
+    "title": "Telecom Sector Investment More Than Doubles to $1.7 Billion",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSzNrZnNXeGtzQ3BSaHNGWUVKbjVPMUNIUHMyVUxXSXlrSEtJZXBwU1NuZWlWSHFRRldvYzVSNHpkcTBlRmkxMEJPWGR6R1lyNmF0NjhmSmJIVjJJWS1RX2o2OEtlN182T2VGNm9BRVRqcm5LUDdFbHZSZWE1ZnBuLWpvcE96cFpEN2N0UA?oc=5",
+    "date": "2026-12-04",
+    "summary_zh": "据巴基斯坦电信管理局（PTA）《2025-26年度报告》，2025-26财年巴基斯坦电信业投资额从上一财年的8.41亿美元增至【17.01亿美元，增长逾一倍】，行业收入增长11%至【1.289万亿卢比】，上财年为1.161万亿卢比；对国库贡献增长6%至4280亿卢比。蜂窝移动业务收入约占总收入65%，达8480亿卢比，其余板块合计4410亿卢比。同期行业外商直接投资流入下降32.3%至6600万美元。PTA表示，投资增长发生在市场整合及5G商用部署相关财务与业务需求背景下；2026年3月频谱拍卖为国库带来【1426亿卢比（约5.096亿美元）】，运营商在招标的597.2兆赫兹中拍得480兆赫兹。截至2026年6月，基站总数达60878个，其中5G基站超1900个；电信用户超2.106亿，含宽带用户1.642亿，数据使用量达31303拍字节；光纤到户订阅增长37%至288万。PTA称，区级互联网牌照和移动虚拟网络运营商牌照开放等改革旨在促进竞争、扩大宽带覆盖，五年优先事项包括监管、牌照与频谱框架现代化及扩展5G、光纤和卫星服务。",
+    "importance": "高"
+  },
+  {
+    "source": "ProPakistani",
+    "title": "SBP Likely to Keep Interest Rate Unchanged to End 2026",
+    "url": "https://propakistani.pk/2026/12/07/sbp-likely-to-keep-interest-rate-unchanged-to-end-2026/",
+    "date": "2026-12-07",
+    "summary_zh": "据Topline Securities调查，【约92%的市场参与者预计】巴基斯坦国家银行（SBP）将在12月14日的货币政策会议上把政策利率维持在【12%不变】，5%的受访者预计加息50个基点，3%预计降息50个基点。Topline也预计央行将按兵不动，理由是食品和油价回落以及正实际利率支持货币政策保持不变。SBP定于12月14日召开2027财年第四次货币政策委员会会议，此前10月26日会议曾加息50个基点至12%。Topline Research称，敏感价格指标已连续四周环比下降，布伦特原油价格自上次会议以来【下跌21%至每桶92美元】，洋葱、番茄、汽油、柴油和液化石油气价格分别下降37%、12%、17%、15%和12%。按当前油价，Topline预计2027财年平均通胀在9.5%至10.5%之间，对应正实际利率150至250个基点；未来12个月平均通胀预计为8.5%，仍高于SBP 5%至7%的中期目标区间。Topline认为考虑降息为时过早，预计未来几次会议将维持利率。二级市场收益率上升，六个月国库券收益率升12个基点至12.37%，六个月KIBOR升6个基点至12.51%，均高于政策利率。",
+    "importance": "高"
+  },
+  {
+    "source": "TechJuice",
+    "title": "SBP Likely to Keep Interest Rate Unchanged at 12% in December",
+    "url": "https://www.techjuice.pk/sbp-likely-to-keep-interest-rate-unchanged-at-12-in-december/",
+    "date": "2026-12-07",
+    "summary_zh": "据Topline Securities调查，巴基斯坦国家银行（SBP）预计将在【12月14日货币政策会议】上把政策利率维持在【12%】不变，约【92%的市场参与者】预期利率不变，5%预期加息50个基点，3%预期降息50个基点。SBP上次于10月26日加息50个基点至12%，此次会议是2027财年第四次货币政策委员会会议。调查显示，敏感价格指数已连续四周下降，布伦特原油价格自上次会议以来下跌【21%至每桶92美元】，洋葱、番茄、汽油、柴油和液化石油气价格亦下降；但预计2027财年平均通胀率在【9.5%至10.5%】之间，实际利率保持150至250个基点的正值。六个月国库券收益率升至12.37%，六个月KIBOR为12.51%。44%受访者预计到2027年6月利率维持12%，另有44%预计下降；44%预计届时卢比兑美元汇率在【275至280卢比】之间。",
+    "importance": "高",
+    "dup_of": "https://propakistani.pk/2026/12/07/sbp-likely-to-keep-interest-rate-unchanged-to-end-2026/"
+  },
+  {
+    "source": "ProPakistani",
+    "title": "Major ISP Warns of Yet Another Internet Slowdown in Pakistan",
+    "url": "https://propakistani.pk/2026/12/07/major-isp-warns-of-yet-another-internet-slowdown-in-pakistan/",
+    "date": "2026-12-07",
+    "summary_zh": "巴基斯坦一家大型互联网服务提供商开始向客户发送邮件，提醒因海底光缆系统计划内维修可能出现网速下降。巴基斯坦电信管理局（PTA）告知消费者，【TW1国际海底光缆系统将于2026年12月8日起进行维护】，维修期为【12月8日至19日】。该ISP表示，此次维护旨在保障互联网服务的可靠性、稳定性和质量；期间用户访问社交媒体平台和视频流媒体应用时可能遭遇网速变慢，【晚间时段尤为明显】。PTA将与相关运营商保持协调并全程监测，以保障服务连续性，该ISP就此致歉并感谢客户耐心。此前2026年内已多次发生海底光缆故障：12月1日PTA宣布PEACE海底光缆因电力故障开始维修，预计持续至12月10日，并已在替代光缆系统上安排额外容量；11月18日PTA报告SMW5海底光缆在距巴海岸约11公里处发生故障，导致部分用户连接问题和网速下降，流量被改道至其他国际链路，11月28日修复完成；同一光缆今年7月1日也曾发生故障，7月3日恢复。巴基斯坦目前依靠【七条海底光缆系统】承担国际互联网连接。",
+    "importance": "中"
+  },
+  {
+    "source": "ProPakistani",
+    "title": "Ufone & Telenor Pakistan Partner with PMAS Arid Agriculture University, Rawalpindi to Advance Digital Agriculture",
+    "url": "https://propakistani.pk/2026/12/07/ufone-telenor-pakistan-partner-with-pmas-arid-agriculture-university-rawalpindi-to-advance-digital-agriculture/",
+    "date": "2026-12-07",
+    "summary_zh": "巴基斯坦电信运营商Ufone与Telenor Pakistan于12月7日与拉瓦尔品第的皮尔·梅赫尔·阿里·沙阿干旱农业大学（PMAS-AAUR）签署谅解备忘录，推动数字农业、基于研究的咨询服务和可持续耕作实践。签约仪式在伊斯兰堡的345总部举行，由PTML数字业务与增值服务副总裁穆罕默德·尚·哈克与该校副校长卡马尔·乌兹·扎曼教授代表签署。双方将把该校的农业科研专长与运营商的数字能力结合，通过其AI农业平台【Khushaal Zamindar】向农民和农业毕业生提供关于认证种子、农业机械化、现代农艺、气候智能农业和精准农业的可靠指导。PTML首席商务官赛义德·阿提夫·拉扎表示，此举旨在【消除社会各领域的数字鸿沟】，把科学知识送达农民。副校长表示，希望将研究成果转化为实用方案，支持巴基斯坦农业转型。",
+    "importance": "中"
+  },
+  {
+    "source": "ProPakistani",
+    "title": "PM Shehbaz Orders Crackdown As Wheat Prices Cross Rs. 6,000",
+    "url": "https://propakistani.pk/2026/12/07/pm-shehbaz-orders-crackdown-as-wheat-prices-cross-rs-6000/",
+    "date": "2026-12-07",
+    "summary_zh": "巴基斯坦总理夏巴兹·谢里夫在拉合尔主持高层会议，审查小麦供应、需求与储备情况，并下令在全国范围内打击小麦囤积行为，称对囤积者不予任何宽待，要求联邦与省级部门协作控制小麦和面粉价格。会议获悉全国小麦库存足以满足需求，但部分地区【40公斤小麦价格已突破6000卢比】，远高于旁遮普省政府为私营收购商设定的【每40公斤3500卢比】基准价。政府已将2026-27粮食年度小麦进口上限从先前批准的100万吨提高至【250万吨】，经济协调委员会于11月27日原则批准，各省修订后的进口需求约为170万吨，目前已有约36万吨进口小麦到货。此外，副总理兼外长伊沙克·达尔在伊斯兰堡主持小麦进口指导委员会会议，审查全国小麦和面粉价格。",
+    "importance": "中"
+  },
+  {
+    "source": "BusinessRecorder",
+    "title": "PTA announces TW1 submarine cable maintenance from December 8 to 19",
+    "url": "https://www.brecorder.com/news/40452466/pta-announces-tw1-submarine-cable-maintenance-from-december-8-to-19",
+    "date": "2026-12-07",
+    "summary_zh": "巴基斯坦电信管理局（PTA）宣布，TW1国际海底光缆系统计划于【12月8日至12月19日】进行维护，预计持续至2026年12月19日。PTA在周一发布的新闻稿中表示，Transworld Associates（TWA）已通过其他国际链路安排【额外容量】，以在维护期间尽可能保障互联网服务可用。PTA称，此次维护工作正与相关利益方及国际合作伙伴协调推进，以确保高效执行并维持网络平稳运行；维护期间PTA将与相关运营商保持密切协调并持续监测情况，以保障服务不中断。",
+    "importance": "中",
+    "dup_of": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE45ZUlDQTJ3SEdkQlIyQ1FjaHRfTVp3OXF1bDJxZ09FelNoZjNuWldFdlpoNy1nLUlQRFVkQ3N4WFJuOXBIOVJoUA?oc=5"
+  },
+  {
     "source": "TechJuice",
     "title": "Pakistan Produces 20.08 Million Mobile Phones in First Nine Months of 2026",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTjZvb25WX25xWWpaUUxCc1YtMnRoaHdSbkNHNXJzT2RSbkhqeHR4YXlSWTRaTFJxODJBTnlDbG5hYXhqS0lwR29oenR5X3lEUC1ySTVBVmZyMjVMWEw5YjJQWjk4TzNHNlA0M050bFlaZWtRcWtxVEpVVVZPV3U2dFZVbTNmNmJxNVlseFFBcmc3ZG9MZ0g0bTlTSUp4c0RZVWc?oc=5",
