@@ -161,3 +161,4 @@
 [2026-11-25T17:47:13] 趋势图月份范围：2025-06 ~ 2026-10（17个月）
 [2026-11-25T17:47:13] 全部数据更新成功：月度用户最新 2026-10，年度指标 6 类（已备份至 industry_index.html.bak-2026-11-25）
 [2026-11-25T17:47:44] 发现可能的新QoS报告，已写入 qos_update_needed.txt，请人工处理
+[2026-12-10T10:22:23] 更新失败（抓取/解析用户数据阶段）：<urlopen error [Errno 8] nodename nor servname provided, or not known>
