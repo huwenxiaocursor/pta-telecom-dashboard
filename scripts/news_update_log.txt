@@ -10650,3 +10650,90 @@ Call log:
 [2026-12-10 10:21:53]   Injected 825 items into index.html
 [2026-12-10 10:21:53] News update complete
 [2026-12-10 10:21:53] ==================================================
+[2026-12-11 10:02:41] ==================================================
+[2026-12-11 10:02:41] News update started
+[2026-12-11 10:02:41] Cache: 1122 existing items
+[2026-12-11 10:02:42] Fetching PTA official [新闻稿] …
+[2026-12-11 10:02:43]   PTA 官网 [新闻稿] 抓取失败：Page.goto: net::ERR_CONNECTION_RESET at https://www.pta.gov.pk/category/press-releases
+Call log:
+  - navigating to "https://www.pta.gov.pk/category/press-releases", waiting until "networkidle"
+
+[2026-12-11 10:02:43] Fetching PTA official [新闻/更新] …
+[2026-12-11 10:02:44]   PTA 官网 [新闻/更新] 抓取失败：Page.goto: net::ERR_CONNECTION_RESET at https://www.pta.gov.pk/category/news-updates
+Call log:
+  - navigating to "https://www.pta.gov.pk/category/news-updates", waiting until "networkidle"
+
+[2026-12-11 10:02:44] Fetching PTA official [公告] …
+[2026-12-11 10:02:45]   PTA 官网 [公告] 抓取失败：Page.goto: net::ERR_CONNECTION_RESET at https://www.pta.gov.pk/category/public-notices
+Call log:
+  - navigating to "https://www.pta.gov.pk/category/public-notices", waiting until "networkidle"
+
+[2026-12-11 10:02:46] Fetching Google News [PTA] …
+[2026-12-11 10:02:48]   Google News [PTA]: 34 items found（取最新 20 条）
+[2026-12-11 10:02:48]     非目标来源已跳过：UrduPoint×9、Digital Pakistan×4、PhoneWorld×4、Bloom Pakistan×4、Bol News×3、NewzTodays×3、Pakistan Connect×3、The Times of India×2
+[2026-12-11 10:02:49] Fetching Google News [SBP] …
+[2026-12-11 10:02:51]   Google News [SBP]: 4 items found（取最新 4 条）
+[2026-12-11 10:02:51]     非目标来源已跳过：Investify×2、Smartkarma×1、Bol News×1、UrduPoint×1、Profit by Pakistan Today×1、The Express Tribune×1、Pkrevenue.com×1、Pakistan Connect×1
+[2026-12-11 10:02:52] Fetching ProPakistani via WP REST API …
+[2026-12-11 10:02:57]   ProPakistani: 3 items found
+[2026-12-11 10:02:58] Fetching Dawn RSS …
+[2026-12-11 10:02:58]   Dawn: 1 items found
+[2026-12-11 10:02:59] Fetching Business Recorder RSS …
+[2026-12-11 10:03:01]   Business Recorder: 0 items found
+[2026-12-11 10:03:02] Fetching TechJuice via WP REST API …
+[2026-12-11 10:03:07]   TechJuice: 1 items found
+[2026-12-11 10:03:09] New items: 20
+[2026-12-11 10:03:09]   同日同标题去重: 20 → 12 条（省下 8 次摘要调用）
+[2026-12-11 10:03:09]   Summarising: PTA Introduces New Framework to Enable Starlink and Global Satellite I …
+[2026-12-11 10:03:12]   Browser fetch failed (https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVZCZnNZY1IwTWxYMUhWRXRhTlJfV0JuRjNtVUJIakgzdmdsQmxqd1ExX0h6a0FiOV9nUjVhcklyTFgxSDdoYW1JM2xyU0tubkRrQWpJQW5Hd25LM0hwenNQMmNjRVd2OHhfa0NJelFRZXRCSzBJRHoyV0NaU1lRSFpHdjdZeTVrTWhSWFlTUW1UWTVZeVJ2ZmRXOHNLcS1Rc3cxdVpUZXhKQkdfOXQyMlItMGo2dw?oc=5): Page.goto: net::ERR_CONNECTION_RESET at https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVZCZnNZY1IwTWxYMUhWRXRhTlJfV0JuRjNtVUJIakgzdmdsQmxqd1ExX0h6a0FiOV9nUjVhcklyTFgxSDdoYW1JM2xyU0tubkRrQWpJQW5Hd25LM0hwenNQMmNjRVd2OHhfa0NJelFRZXRCSzBJRHoyV0NaU1lRSFpHdjdZeTVrTWhSWFlTUW1UWTVZeVJ2ZmRXOHNLcS1Rc3cxdVpUZXhKQkdfOXQyMlItMGo2dw?oc=5
+Call log:
+  - navigating to "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVZCZnNZY1IwTWxYMUhWRXRhTlJfV0JuRjNtVUJIakgzdmdsQmxqd1ExX0h6a0FiOV9nUjVhcklyTFgxSDdoYW1JM2xyU0tubkRrQWpJQW5Hd25LM0hwenNQMmNjRVd2OHhfa0NJelFRZXRCSzBJRHoyV0NaU1lRSFpHdjdZeTVrTWhSWFlTUW1UWTVZeVJ2ZmRXOHNLcS1Rc3cxdVpUZXhKQkdfOXQyMlItMGo2dw?oc=5", waiting until "domcontentloaded"
+
+[2026-12-11 10:03:12]     ! no article text — title-only summary (may be unreliable)
+[2026-12-11 10:03:14]   Summarising: PTA Gives Mobile Networks Final Warning to Fix Customer Service Issues …
+[2026-12-11 10:03:17]   Summarising: PTA Warns of Further Measures if Netflix Doesn’t Pull Indian Content i …
+[2026-12-11 10:03:20]   Browser fetch failed (https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYVFJLWV5T3J1c0h0NzJubWJ4ZTFNX2g5VS1fOXBvT0ZrUGxrZF9UWndhMFp1eFRGaFJiTDROZWNpZnRSWV9jcDg3TUdRazVXa1dCaEtpNXNDY0hadlJLcE9Pczd2ZmxMVjRGUEtZY09sU1dJaXpfNExvN2ZYNzVCemlSZFF3YVlqMEVLTnJoZVdrS3lZTWFQUEl4NkozY0RoeXE0SmZXVnMxSzNER1p4UU9TTWRwYW9CbFI00gG7AUFVX3lxTE9hUUktZXlPcnVzSHQ3Mm5tYnhlMU1faDlVLV85cG9PRmtQbGtkX1Rad2EwWnV4VEZoUmJMNE5lY2lmdFJZX2NwODdNR1FrNVdrV0JoS2k1c0NjSFp2UktwT09zN3ZmbExWNEZQS1ljT2xTV0lpel80TG83Zlg3NUJ6aVJkUXdhWWowRUtOcmhlV2tLeVlNYVBQSXg2SjNjRGh5cTRKZldWczFLM0RHWnhRT1NNZHBhb0JsUjQ?oc=5): Page.goto: net::ERR_CONNECTION_RESET at https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYVFJLWV5T3J1c0h0NzJubWJ4ZTFNX2g5VS1fOXBvT0ZrUGxrZF9UWndhMFp1eFRGaFJiTDROZWNpZnRSWV9jcDg3TUdRazVXa1dCaEtpNXNDY0hadlJLcE9Pczd2ZmxMVjRGUEtZY09sU1dJaXpfNExvN2ZYNzVCemlSZFF3YVlqMEVLTnJoZVdrS3lZTWFQUEl4NkozY0RoeXE0SmZXVnMxSzNER1p4UU9TTWRwYW9CbFI00gG7AUFVX3lxTE9hUUktZXlPcnVzSHQ3Mm5tYnhlMU1faDlVLV85cG9PRmtQbGtkX1Rad2EwWnV4VEZoUmJMNE5lY2lmdFJZX2NwODdNR1FrNVdrV0JoS2k1c0NjSFp2UktwT09zN3ZmbExWNEZQS1ljT2xTV0lpel80TG83Zlg3NUJ6aVJkUXdhWWowRUtOcmhlV2tLeVlNYVBQSXg2SjNjRGh5cTRKZldWczFLM0RHWnhRT1NNZHBhb0JsUjQ?oc=5
+Call log:
+  - navigating to "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYVFJLWV5T3J1c0h0NzJubWJ4ZTFNX2g5VS1fOXBvT0ZrUGxrZF9UWndhMFp1eFRGaFJiTDROZWNpZnRSWV9jcDg3TUdRazVXa1dCaEtpNXNDY0hadlJLcE9Pczd2ZmxMVjRGUEtZY09sU1dJaXpfNExvN2ZYNzVCemlSZFF3YVlqMEVLTnJoZVdrS3lZTWFQUEl4NkozY0RoeXE0SmZXVnMxSzNER1p4UU9TTWRwYW9CbFI00gG7AUFVX3lxTE9hUUktZXlPcnVzSHQ3Mm5tYnhlMU1faDlVLV85cG9PRmtQbGtkX1Rad2EwWnV4VEZoUmJMNE5lY2lmdFJZX2NwODdNR1FrNVdrV0JoS2k1c0NjSFp2UktwT09zN3ZmbExWNEZQS1ljT2xTV0lpel80TG83Zlg3NUJ6aVJkUXdhWWowRUtOcmhlV2tLeVlNYVBQSXg2SjNjRGh5cTRKZldWczFLM0RHWnhRT1NNZHBhb0JsUjQ?oc=5", waiting until "domcontentloaded"
+
+[2026-12-11 10:03:20]     ! no article text — title-only summary (may be unreliable)
+[2026-12-11 10:03:23]   Summarising: PTA to Protect Mobile Users From Unexpected Roaming Charges …
+[2026-12-11 10:03:25]   Browser fetch failed (https://news.google.com/rss/articles/CBMimwFBVV95cUxPSUptNmRxTkxuaTE3b1gtWWU1M1dpTEZJUURKaFdwWFZjYko0SnBWcUhXelFZeGxXa1dpbHd6MXpjT1I4SWlhZTRvaUhFWmFwei1LcnQwaUdzWUF6c19yT3NodXRhQ3lMQnFXUG9CelBQX0gzSUNtN0pONjEzbVdOSnJwUWEya2ktOE1UWUd3aFBhUW5OY2pqUmI0b9IBoAFBVV95cUxPY3pxZnVJd2haTU1yQzlyTElJRi1VaVgwZlFMX3lXa2tJbUxEZ3hOMkRzWUx6TWVlYlpkOG1PQUM4S0prR1ZKRTd2d0VNT0tpUk5hYks1ejRfbDdOU3dNb3FTQ1VhOWNrVDdRWXdxdmd3UHNkM1paY0w3RXNhZEx2NFcwN3Q1Qk1EUEFMQVAycWxIUVNKUzB1UmJnTXVyZHoy?oc=5): Page.goto: net::ERR_CONNECTION_RESET at https://news.google.com/rss/articles/CBMimwFBVV95cUxPSUptNmRxTkxuaTE3b1gtWWU1M1dpTEZJUURKaFdwWFZjYko0SnBWcUhXelFZeGxXa1dpbHd6MXpjT1I4SWlhZTRvaUhFWmFwei1LcnQwaUdzWUF6c19yT3NodXRhQ3lMQnFXUG9CelBQX0gzSUNtN0pONjEzbVdOSnJwUWEya2ktOE1UWUd3aFBhUW5OY2pqUmI0b9IBoAFBVV95cUxPY3pxZnVJd2haTU1yQzlyTElJRi1VaVgwZlFMX3lXa2tJbUxEZ3hOMkRzWUx6TWVlYlpkOG1PQUM4S0prR1ZKRTd2d0VNT0tpUk5hYks1ejRfbDdOU3dNb3FTQ1VhOWNrVDdRWXdxdmd3UHNkM1paY0w3RXNhZEx2NFcwN3Q1Qk1EUEFMQVAycWxIUVNKUzB1UmJnTXVyZHoy?oc=5
+Call log:
+  - navigating to "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSUptNmRxTkxuaTE3b1gtWWU1M1dpTEZJUURKaFdwWFZjYko0SnBWcUhXelFZeGxXa1dpbHd6MXpjT1I4SWlhZTRvaUhFWmFwei1LcnQwaUdzWUF6c19yT3NodXRhQ3lMQnFXUG9CelBQX0gzSUNtN0pONjEzbVdOSnJwUWEya2ktOE1UWUd3aFBhUW5OY2pqUmI0b9IBoAFBVV95cUxPY3pxZnVJd2haTU1yQzlyTElJRi1VaVgwZlFMX3lXa2tJbUxEZ3hOMkRzWUx6TWVlYlpkOG1PQUM4S0prR1ZKRTd2d0VNT0tpUk5hYks1ejRfbDdOU3dNb3FTQ1VhOWNrVDdRWXdxdmd3UHNkM1paY0w3RXNhZEx2NFcwN3Q1Qk1EUEFMQVAycWxIUVNKUzB1UmJnTXVyZHoy?oc=5", waiting until "domcontentloaded"
+
+[2026-12-11 10:03:25]     ! no article text — title-only summary (may be unreliable)
+[2026-12-11 10:03:27]   Summarising: PTA survey exposes gaps in telecom customer services, emergency helpli …
+[2026-12-11 10:03:30]   Browser fetch failed (https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sLXo4TDMzVzVPUU1nbXVXVVFqOVQ1aUgycUduZUFtMTlsdHMxd3NQOWFQUkZ2LXhFTTJTR0dtMTg3Rmd6cmxxcnF4eC1yUFNmM0NoUGln0gFWQVVfeXFMTWwtejhMMzNXNU9RTWdtdVdVUWo5VDVpSDJxR25lQW0xOWx0czF3c1A5YVBSRnYteEVNMlNHR20xODdGZ3pybHFycXh4LXJQU2YzQ2hQaWc?oc=5): Page.goto: net::ERR_CONNECTION_RESET at https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sLXo4TDMzVzVPUU1nbXVXVVFqOVQ1aUgycUduZUFtMTlsdHMxd3NQOWFQUkZ2LXhFTTJTR0dtMTg3Rmd6cmxxcnF4eC1yUFNmM0NoUGln0gFWQVVfeXFMTWwtejhMMzNXNU9RTWdtdVdVUWo5VDVpSDJxR25lQW0xOWx0czF3c1A5YVBSRnYteEVNMlNHR20xODdGZ3pybHFycXh4LXJQU2YzQ2hQaWc?oc=5
+Call log:
+  - navigating to "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sLXo4TDMzVzVPUU1nbXVXVVFqOVQ1aUgycUduZUFtMTlsdHMxd3NQOWFQUkZ2LXhFTTJTR0dtMTg3Rmd6cmxxcnF4eC1yUFNmM0NoUGln0gFWQVVfeXFMTWwtejhMMzNXNU9RTWdtdVdVUWo5VDVpSDJxR25lQW0xOWx0czF3c1A5YVBSRnYteEVNMlNHR20xODdGZ3pybHFycXh4LXJQU2YzQ2hQaWc?oc=5", waiting until "domcontentloaded"
+
+[2026-12-11 10:03:30]     ! no article text — title-only summary (may be unreliable)
+[2026-12-11 10:03:32]   Summarising: Telenor Pakistan to Cease Operations as Separate Entity Following Merg …
+[2026-12-11 10:03:35]   Browser fetch failed (https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1l5YkJTcFpOTTZleFJFdFozdURNYmpUbkQwV3ZKVVZZeGxUX3Fhckpsc09PTDRqZ3JMZ0xCdHc2aXRSSzdRMWNZTENadTRRVjVtVllLRGpsd0ZYQ2NNZzVVSlJhbkFJV0RvTXE5ZmlqSk1pcGtmZDRXanZBYkh4SjNBS3pMUVBtQmk2NUN5YVZkQ3VOckpsZXJvZ2VXVW9Ma2puUTduOTcwWHRJNGc?oc=5): Page.goto: net::ERR_CONNECTION_RESET at https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1l5YkJTcFpOTTZleFJFdFozdURNYmpUbkQwV3ZKVVZZeGxUX3Fhckpsc09PTDRqZ3JMZ0xCdHc2aXRSSzdRMWNZTENadTRRVjVtVllLRGpsd0ZYQ2NNZzVVSlJhbkFJV0RvTXE5ZmlqSk1pcGtmZDRXanZBYkh4SjNBS3pMUVBtQmk2NUN5YVZkQ3VOckpsZXJvZ2VXVW9Ma2puUTduOTcwWHRJNGc?oc=5
+Call log:
+  - navigating to "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1l5YkJTcFpOTTZleFJFdFozdURNYmpUbkQwV3ZKVVZZeGxUX3Fhckpsc09PTDRqZ3JMZ0xCdHc2aXRSSzdRMWNZTENadTRRVjVtVllLRGpsd0ZYQ2NNZzVVSlJhbkFJV0RvTXE5ZmlqSk1pcGtmZDRXanZBYkh4SjNBS3pMUVBtQmk2NUN5YVZkQ3VOckpsZXJvZ2VXVW9Ma2puUTduOTcwWHRJNGc?oc=5", waiting until "domcontentloaded"
+
+[2026-12-11 10:03:35]     ! no article text — title-only summary (may be unreliable)
+[2026-12-11 10:03:37]   Summarising: PTA Proposes Lifetime Validity for Prepaid Mobile Balance …
+[2026-12-11 10:03:40]   Browser fetch failed (https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa1c0YmlwR09jUHpvUkZ2UzZQeHYyWjMwUl9VZ0FLVmRFTTRJWGlWSjlfSmhWZFQ0RHJKRkpLM1JQQlRZWGQ5RjdDemE4UXZqazExTVB6aEJuYkxzQVlEYzQ1TE1ucWlqYWt6U29SS2tWcnkycmI4c2N3bHZRM0dXWmNOaGVMSzdNM3Zr?oc=5): Page.goto: net::ERR_CONNECTION_RESET at https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa1c0YmlwR09jUHpvUkZ2UzZQeHYyWjMwUl9VZ0FLVmRFTTRJWGlWSjlfSmhWZFQ0RHJKRkpLM1JQQlRZWGQ5RjdDemE4UXZqazExTVB6aEJuYkxzQVlEYzQ1TE1ucWlqYWt6U29SS2tWcnkycmI4c2N3bHZRM0dXWmNOaGVMSzdNM3Zr?oc=5
+Call log:
+  - navigating to "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa1c0YmlwR09jUHpvUkZ2UzZQeHYyWjMwUl9VZ0FLVmRFTTRJWGlWSjlfSmhWZFQ0RHJKRkpLM1JQQlRZWGQ5RjdDemE4UXZqazExTVB6aEJuYkxzQVlEYzQ1TE1ucWlqYWt6U29SS2tWcnkycmI4c2N3bHZRM0dXWmNOaGVMSzdNM3Zr?oc=5", waiting until "domcontentloaded"
+
+[2026-12-11 10:03:40]     ! no article text — title-only summary (may be unreliable)
+[2026-12-11 10:03:42]   Summarising: PTA Confirms Internet Traffic Has Returned to Normal in Pakistan …
+[2026-12-11 10:03:45]   Browser fetch failed (https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlhHdjlONkl5NUtoUXZ6N014Nk81RHJNbUhLRGNvWjBkV0FSblR5azFIN1NvcHJSTFhhbFlPWmVCV0IyVl9fWEgzQWlXVE1zcHRUZmNTNFJkRVdBTFNPOENwNXdPM2dCSTVuY196OHVuYjNTWWtURkhNcnlzTTBVb2trWjNWYkxiMmhkNEF0T3R0X0V5dDF0Vm5IR244U2o3cDZvYQ?oc=5): Page.goto: net::ERR_CONNECTION_RESET at https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlhHdjlONkl5NUtoUXZ6N014Nk81RHJNbUhLRGNvWjBkV0FSblR5azFIN1NvcHJSTFhhbFlPWmVCV0IyVl9fWEgzQWlXVE1zcHRUZmNTNFJkRVdBTFNPOENwNXdPM2dCSTVuY196OHVuYjNTWWtURkhNcnlzTTBVb2trWjNWYkxiMmhkNEF0T3R0X0V5dDF0Vm5IR244U2o3cDZvYQ?oc=5
+Call log:
+  - navigating to "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlhHdjlONkl5NUtoUXZ6N014Nk81RHJNbUhLRGNvWjBkV0FSblR5azFIN1NvcHJSTFhhbFlPWmVCV0IyVl9fWEgzQWlXVE1zcHRUZmNTNFJkRVdBTFNPOENwNXdPM2dCSTVuY196OHVuYjNTWWtURkhNcnlzTTBVb2trWjNWYkxiMmhkNEF0T3R0X0V5dDF0Vm5IR244U2o3cDZvYQ?oc=5", waiting until "domcontentloaded"
+
+[2026-12-11 10:03:45]     ! no article text — title-only summary (may be unreliable)
+[2026-12-11 10:03:47]   Summarising: SBP Reserves Gain $11 Million in One Week …
+[2026-12-11 10:03:50]   Summarising: PTA Writes to Netflix Again Over Continued Availability of Indian Cont …
+[2026-12-11 10:03:54]   Summarising: Remittances increase 15.6pc YoY in Nov 2026: SBP …
+[2026-12-11 10:03:56]   Summarising: PTA Once Again Asks Netflix to Suspend Indian Content in Pakistan …
+[2026-12-11 10:04:02] Cache saved: 1134 total items
+[2026-12-11 10:04:02]   Cross-source dedup: tagged 2 duplicate-event item(s) with dup_of
+[2026-12-11 10:04:03]   Dedup: 组内实体不连通，拆成 2 组 — PTA survey exposes gaps in telecom ‖ PTA Gives Mobile Networks Final Wa
+[2026-12-11 10:04:03]   Injected 832 items into index.html
+[2026-12-11 10:04:03] News update complete
+[2026-12-11 10:04:03] ==================================================
