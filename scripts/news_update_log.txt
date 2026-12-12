@@ -10737,3 +10737,43 @@ Call log:
 [2026-12-11 10:04:03]   Injected 832 items into index.html
 [2026-12-11 10:04:03] News update complete
 [2026-12-11 10:04:03] ==================================================
+[2026-12-12 09:00:15] ==================================================
+[2026-12-12 09:00:15] News update started
+[2026-12-12 09:00:15] Cache: 1134 existing items
+[2026-12-12 09:00:16] Fetching PTA official [新闻稿] …
+[2026-12-12 09:01:17]   PTA 官网 [新闻稿] 抓取失败：Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.pta.gov.pk/category/press-releases", waiting until "networkidle"
+
+[2026-12-12 09:01:17] Fetching PTA official [新闻/更新] …
+[2026-12-12 09:01:48]   PTA official [新闻/更新]: 0 items found
+[2026-12-12 09:01:48] Fetching PTA official [公告] …
+[2026-12-12 09:02:20]   PTA official [公告]: 0 items found
+[2026-12-12 09:02:21] Fetching Google News [PTA] …
+[2026-12-12 09:02:25]   Google News [PTA]: 34 items found（取最新 20 条）
+[2026-12-12 09:02:25]     非目标来源已跳过：UrduPoint×8、Digital Pakistan×3、PhoneWorld×3、Bol News×3、Bloom Pakistan×3、Pkrevenue.com×3、The Times of India×2、HUM News English×2
+[2026-12-12 09:02:26] Fetching Google News [SBP] …
+[2026-12-12 09:02:27]   Google News [SBP]: 0 items found（取最新 0 条）
+[2026-12-12 09:02:53] Fetching ProPakistani via WP REST API …
+[2026-12-12 09:02:57]   ProPakistani: 2 items found
+[2026-12-12 09:02:59] Fetching Dawn RSS …
+[2026-12-12 09:02:59]   Dawn: 1 items found
+[2026-12-12 09:05:41] Fetching Business Recorder RSS …
+[2026-12-12 09:05:44]   Business Recorder: 0 items found
+[2026-12-12 09:05:45] Fetching TechJuice via WP REST API …
+[2026-12-12 09:05:51]   TechJuice: 3 items found
+[2026-12-12 09:05:52] New items: 10
+[2026-12-12 09:05:52]   同日同标题去重: 10 → 4 条（省下 6 次摘要调用）
+[2026-12-12 09:05:52]   Summarising: PTA Reviews Telecom Service Quality in Karachi, Directs Operators to A …
+[2026-12-12 09:05:58]   Summarising: PTA Extends SIM Disowning Period to 365 Days to Prevent Illegal SIM Re …
+[2026-12-12 09:06:11]   Browser fetch failed (https://news.google.com/rss/articles/CBMiqgFBVV95cUxObUd0N1RZRjd3cnFfWGtkREFxNFhwOF9QZjZDR3FwcHFRTDBNVHMtT3ItVVlqYUpITnJfUFFHWndJYkd3dWJhZ0JDQWNMejFCcXF6amdtR1FuVlZnNDZZTmU5ei00aDRNNGFYaVlGQnlDWkhLRFFmYTdxN2ZUWlV2aS1NZDk1R3draFl4di1GMHliSllDdXlBTUpNVGtzaExyVmxCb1dlZTdOZw?oc=5): Page.goto: net::ERR_CONNECTION_RESET at https://news.google.com/rss/articles/CBMiqgFBVV95cUxObUd0N1RZRjd3cnFfWGtkREFxNFhwOF9QZjZDR3FwcHFRTDBNVHMtT3ItVVlqYUpITnJfUFFHWndJYkd3dWJhZ0JDQWNMejFCcXF6amdtR1FuVlZnNDZZTmU5ei00aDRNNGFYaVlGQnlDWkhLRFFmYTdxN2ZUWlV2aS1NZDk1R3draFl4di1GMHliSllDdXlBTUpNVGtzaExyVmxCb1dlZTdOZw?oc=5
+Call log:
+  - navigating to "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObUd0N1RZRjd3cnFfWGtkREFxNFhwOF9QZjZDR3FwcHFRTDBNVHMtT3ItVVlqYUpITnJfUFFHWndJYkd3dWJhZ0JDQWNMejFCcXF6amdtR1FuVlZnNDZZTmU5ei00aDRNNGFYaVlGQnlDWkhLRFFmYTdxN2ZUWlV2aS1NZDk1R3draFl4di1GMHliSllDdXlBTUpNVGtzaExyVmxCb1dlZTdOZw?oc=5", waiting until "domcontentloaded"
+
+[2026-12-12 09:06:11]     ! no article text — title-only summary (may be unreliable)
+[2026-12-12 09:06:14]   Summarising: Jazz Leads Customer Service Performance in PTA’s Q3 2026 Survey …
+[2026-12-12 09:06:18]   Summarising: Telecom Appellate Tribunal Has 62 Pending Cases as of October 2026 …
+[2026-12-12 09:06:24] Cache saved: 1138 total items
+[2026-12-12 09:06:26]   Injected 834 items into index.html
+[2026-12-12 09:06:26] News update complete
+[2026-12-12 09:06:26] ==================================================
