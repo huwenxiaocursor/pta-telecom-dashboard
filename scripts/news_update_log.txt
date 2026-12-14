@@ -10812,3 +10812,62 @@ Call log:
 [2026-12-13 09:17:56]   Injected 835 items into index.html
 [2026-12-13 09:17:56] News update complete
 [2026-12-13 09:17:56] ==================================================
+[2026-12-14 09:59:48] ==================================================
+[2026-12-14 09:59:48] News update started
+[2026-12-14 09:59:48] Cache: 1140 existing items
+[2026-12-14 09:59:50] Fetching PTA official [新闻稿] …
+[2026-12-14 09:59:59]   PTA official [新闻稿]: 40 items found
+[2026-12-14 09:59:59] Fetching PTA official [新闻/更新] …
+[2026-12-14 10:00:09]   PTA official [新闻/更新]: 0 items found
+[2026-12-14 10:00:09] Fetching PTA official [公告] …
+[2026-12-14 10:00:26]   PTA official [公告]: 0 items found
+[2026-12-14 10:00:27] Fetching Google News [PTA] …
+[2026-12-14 10:00:29]   Google News [PTA]: 29 items found（取最新 20 条）
+[2026-12-14 10:00:29]     非目标来源已跳过：UrduPoint×12、Digital Pakistan×5、Bloom Pakistan×3、Pkrevenue.com×3、The Times of India×2、PhoneWorld×2、The News Pakistan×2、Pakistan Connect×2
+[2026-12-14 10:00:30] Fetching Google News [SBP] …
+[2026-12-14 10:00:32]   Google News [SBP]: 7 items found（取最新 7 条）
+[2026-12-14 10:00:32]     非目标来源已跳过：Geo News×2、UrduPoint×2、Minute Mirror×1、Smartkarma×1、Investify×1、IntelliNews×1、Dunya News×1、Profit by Pakistan Today×1
+[2026-12-14 10:00:33] Fetching ProPakistani via WP REST API …
+[2026-12-14 10:00:38]   ProPakistani: 3 items found
+[2026-12-14 10:00:39] Fetching Dawn RSS …
+[2026-12-14 10:00:40]   Dawn: 0 items found
+[2026-12-14 10:00:41] Fetching Business Recorder RSS …
+[2026-12-14 10:00:42]   Business Recorder: 1 items found
+[2026-12-14 10:00:43] Fetching TechJuice via WP REST API …
+[2026-12-14 10:00:49]   TechJuice: 2 items found
+[2026-12-14 10:00:50] New items: 19
+[2026-12-14 10:00:50]   同日同标题去重: 19 → 9 条（省下 10 次摘要调用）
+[2026-12-14 10:00:50]   Summarising: PTA Completes First Phase of Telecom QoS Survey in Five Sindh District …
+[2026-12-14 10:00:59]   Summarising: PTCL to Take Over Telenor’s LDI Unit …
+[2026-12-14 10:01:03]   Summarising: A New Telecom Giant Just Emerged in Pakistan: e&amp; Pakistan …
+[2026-12-14 10:01:08]   Browser fetch failed (https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ2NCX2s4ZE55T2FsZGw0T0Z1X0VRX283d1RfRGxlMjlnQ0FUTHNGWThQRjVJSDlwckh0bUVUWXpUQnFRbGNEdlNWanRIQklRbG4wbXBHN3hkXzI0TDIyZmpWRVZJQy1ya0JiWF9ZRDExdXEwbUtiNTJ1Qy1JSkZmZUxKTGJsUndtc1N0bA?oc=5): Page.goto: net::ERR_CONNECTION_RESET at https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ2NCX2s4ZE55T2FsZGw0T0Z1X0VRX283d1RfRGxlMjlnQ0FUTHNGWThQRjVJSDlwckh0bUVUWXpUQnFRbGNEdlNWanRIQklRbG4wbXBHN3hkXzI0TDIyZmpWRVZJQy1ya0JiWF9ZRDExdXEwbUtiNTJ1Qy1JSkZmZUxKTGJsUndtc1N0bA?oc=5
+Call log:
+  - navigating to "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ2NCX2s4ZE55T2FsZGw0T0Z1X0VRX283d1RfRGxlMjlnQ0FUTHNGWThQRjVJSDlwckh0bUVUWXpUQnFRbGNEdlNWanRIQklRbG4wbXBHN3hkXzI0TDIyZmpWRVZJQy1ya0JiWF9ZRDExdXEwbUtiNTJ1Qy1JSkZmZUxKTGJsUndtc1N0bA?oc=5", waiting until "domcontentloaded"
+
+[2026-12-14 10:01:08]     ! no article text — title-only summary (may be unreliable)
+[2026-12-14 10:01:10]   Summarising: Internet Services Fully Restored in Islamabad &amp; Rawalpindi …
+[2026-12-14 10:01:13]   Browser fetch failed (https://news.google.com/rss/articles/CBMiigFBVV95cUxQeUVERmlwMWdiSXJRdnFHLTFMLThZR3NkU2lnY251Y0hIU05MUGZmbnFicU9qdVdMaGlDVmlDMlh0TVB1MHh5M3Z6Qy01cjkxOUtrb1MydjdnenppS2drODJKeGpLX1k1aWU1eURMeWVILXFlR254NzRzbjFqU1JzQU9EUWllbnFiYWc?oc=5): Page.goto: net::ERR_CONNECTION_RESET at https://news.google.com/rss/articles/CBMiigFBVV95cUxQeUVERmlwMWdiSXJRdnFHLTFMLThZR3NkU2lnY251Y0hIU05MUGZmbnFicU9qdVdMaGlDVmlDMlh0TVB1MHh5M3Z6Qy01cjkxOUtrb1MydjdnenppS2drODJKeGpLX1k1aWU1eURMeWVILXFlR254NzRzbjFqU1JzQU9EUWllbnFiYWc?oc=5
+Call log:
+  - navigating to "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeUVERmlwMWdiSXJRdnFHLTFMLThZR3NkU2lnY251Y0hIU05MUGZmbnFicU9qdVdMaGlDVmlDMlh0TVB1MHh5M3Z6Qy01cjkxOUtrb1MydjdnenppS2drODJKeGpLX1k1aWU1eURMeWVILXFlR254NzRzbjFqU1JzQU9EUWllbnFiYWc?oc=5", waiting until "domcontentloaded"
+
+[2026-12-14 10:01:13]     ! no article text — title-only summary (may be unreliable)
+[2026-12-14 10:01:17]   Summarising: Finance: Why monetary policy fails to decelerate food prices …
+[2026-12-14 10:01:20]   Summarising: SBP to review interest rate in last MPC of 2026 …
+[2026-12-14 10:01:23]   Summarising: SBP will keep policy rate unchanged …
+[2026-12-14 10:01:26]   Browser fetch failed (https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MTU13TWM1MXcwdjBRWElPY0YtLVRJWjVndElWRzNhdzM0Q2stUU5LWEZwWUEtVHFKSE9zdnZpNm5GbEZtbWI5VUNiMXFSSmJS0gFWQVVfeXFMTm9iRC14X2xVbnoxMThBakJjTXphYlp1X2R6OXVYQ0ZGOURyelYwa2w3ZnNCOERQVjd0cmpXaUU4SkdiWmltclpfM1FyVUdhU3dBc3F4YUE?oc=5): Page.goto: net::ERR_CONNECTION_RESET at https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MTU13TWM1MXcwdjBRWElPY0YtLVRJWjVndElWRzNhdzM0Q2stUU5LWEZwWUEtVHFKSE9zdnZpNm5GbEZtbWI5VUNiMXFSSmJS0gFWQVVfeXFMTm9iRC14X2xVbnoxMThBakJjTXphYlp1X2R6OXVYQ0ZGOURyelYwa2w3ZnNCOERQVjd0cmpXaUU4SkdiWmltclpfM1FyVUdhU3dBc3F4YUE?oc=5
+Call log:
+  - navigating to "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MTU13TWM1MXcwdjBRWElPY0YtLVRJWjVndElWRzNhdzM0Q2stUU5LWEZwWUEtVHFKSE9zdnZpNm5GbEZtbWI5VUNiMXFSSmJS0gFWQVVfeXFMTm9iRC14X2xVbnoxMThBakJjTXphYlp1X2R6OXVYQ0ZGOURyelYwa2w3ZnNCOERQVjd0cmpXaUU4SkdiWmltclpfM1FyVUdhU3dBc3F4YUE?oc=5", waiting until "domcontentloaded"
+
+[2026-12-14 10:01:26]     ! no article text — title-only summary (may be unreliable)
+[2026-12-14 10:01:28]   Summarising: Monetary policy: Time to pause …
+[2026-12-14 10:01:32]   Browser fetch failed (https://news.google.com/rss/articles/CBMieEFVX3lxTE9FbmZ5VW9UeDBMM2V0b1NvYnI2dEo2dkpTeVdRUzY0dVBUSmZQcmZ4Tk1CcTVURjZzTUx2amVhMGs5YmZ6S2VSUmhEblVVUk11REFuelNST3RYT21majZRakY1MlRSRENqTE80UUdlNDBaS3dESDJwLdIBVkFVX3lxTE5JVjROejhnOHhOMGNiNUlUNHhabWtlTS1nMjVhUlFkLVZjdDhCMUN1Zk1KNVdpd01pVGF6OU1EVTIwV2otcV9DMWN0eDFJVWFadHhfNW1n?oc=5): Page.goto: net::ERR_CONNECTION_RESET at https://news.google.com/rss/articles/CBMieEFVX3lxTE9FbmZ5VW9UeDBMM2V0b1NvYnI2dEo2dkpTeVdRUzY0dVBUSmZQcmZ4Tk1CcTVURjZzTUx2amVhMGs5YmZ6S2VSUmhEblVVUk11REFuelNST3RYT21majZRakY1MlRSRENqTE80UUdlNDBaS3dESDJwLdIBVkFVX3lxTE5JVjROejhnOHhOMGNiNUlUNHhabWtlTS1nMjVhUlFkLVZjdDhCMUN1Zk1KNVdpd01pVGF6OU1EVTIwV2otcV9DMWN0eDFJVWFadHhfNW1n?oc=5
+Call log:
+  - navigating to "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FbmZ5VW9UeDBMM2V0b1NvYnI2dEo2dkpTeVdRUzY0dVBUSmZQcmZ4Tk1CcTVURjZzTUx2amVhMGs5YmZ6S2VSUmhEblVVUk11REFuelNST3RYT21majZRakY1MlRSRENqTE80UUdlNDBaS3dESDJwLdIBVkFVX3lxTE5JVjROejhnOHhOMGNiNUlUNHhabWtlTS1nMjVhUlFkLVZjdDhCMUN1Zk1KNVdpd01pVGF6OU1EVTIwV2otcV9DMWN0eDFJVWFadHhfNW1n?oc=5", waiting until "domcontentloaded"
+
+[2026-12-14 10:01:32]     ! no article text — title-only summary (may be unreliable)
+[2026-12-14 10:01:35]   Summarising: SBP Likely to Keep Interest Rate Unchanged to End 2026 …
+[2026-12-14 10:01:39] Cache saved: 1149 total items
+[2026-12-14 10:01:39]   Cross-source dedup: tagged 1 duplicate-event item(s) with dup_of
+[2026-12-14 10:01:40]   Injected 844 items into index.html
+[2026-12-14 10:01:41] News update complete
+[2026-12-14 10:01:41] ==================================================
