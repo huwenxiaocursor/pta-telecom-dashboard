@@ -1,5 +1,110 @@
 [
   {
+    "source": "BusinessRecorder",
+    "title": "PTA urges mobile users to verify SIMs by December 31",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JQ0pZWTRJX0tTVE9tQzhpNzJEMnR6SC1KMXhTTnhyQnJkcm92WkFMeksyWmx5ZkRhUUwtendfejBYdy1GYzlRSnpDXzAxUEVQMmJ0VV9B0gFWQVVfeXFMTklDSllZNElfS1NUT21DOGk3MkQydHpILUoxeFNOeHJCcmRyb3ZaQUx6SzJabHlmRGFRTC16d196MFh3LUZjOVFKekNfMDFQRVAyYnRVX0E?oc=5",
+    "date": "2026-12-18",
+    "summary_zh": "巴基斯坦电信管理局（PTA）于12月18日（周五）发布新闻稿，敦促手机用户【在2026年12月31日前核实】以本人国民身份证（CNIC）登记的所有SIM卡，并确保这些号码仅由本人或家庭成员使用。用户可将【13位CNIC号码（不含连字符）发送至668】查询名下登记的SIM卡数量，也可访问https://cnic.sims.pk/查看各运营商名下的号码。PTA表示，若发现未知或未经授权的号码，应立即通过授权客服中心或特许经营店联系相关移动运营商更正记录。该监管机构警告，【自2027年1月1日起】，个人可能需对以其CNIC登记的SIM卡被滥用承担责任。",
+    "importance": "中"
+  },
+  {
+    "source": "ProPakistani",
+    "title": "CyberConnect 2026: Wateen and PTA Bring Industry Together on Cybersecurity and Resilience",
+    "url": "https://propakistani.pk/2026/12/18/cyberconnect-2026-wateen-and-pta-bring-industry-together-on-cybersecurity-and-resilience/",
+    "date": "2026-12-18",
+    "summary_zh": "Wateen与巴基斯坦电信管理局（PTA）联合举办【CyberConnect 2026】知识分享活动，汇聚行业领袖与专家，讨论组织如何在日益互联的环境中保持安全与韧性。Wateen首席执行官Adil Rashid在会上赞扬PTA在强化巴基斯坦网络安全格局、提升监管准备度及推动全行业协作方面的领导作用。PTA方面出席者包括合规与执法成员【Dr. Khawar Siddique Khokhar】、CVD总干事Dr. Muhammad Mukaram Khan及执法总干事Brig. Amer Shahzad。与会者就不断演变的威胁态势、加强网络防御及协作保护关键数字基础设施交换意见，强调网络安全是【全行业共同责任】。Wateen对演讲嘉宾、小组成员及参会者表示感谢。",
+    "importance": "低"
+  },
+  {
+    "source": "TechJuice",
+    "title": "PTA Sets Deadline to Verify SIMs Against CNICs",
+    "url": "https://www.techjuice.pk/pta-sets-deadline-to-verify-sims-against-cnics/",
+    "date": "2026-12-18",
+    "summary_zh": "巴基斯坦电信管理局（PTA）于12月18日发布新闻稿，要求全国手机用户【在2026年12月31日前】核验所有以本人身份证（CNIC）登记的SIM卡，并确保这些号码仅由本人或家庭成员使用。用户可将13位CNIC号码（不含连字符）发送至668查询名下SIM卡数量，也可通过官方SIM信息系统查看各网络登记详情。若发现未知或未经授权的SIM卡，应立即通过授权客服中心或特许经营店联系所属移动运营商。PTA将【2026年12月31日设为核验截止期限】，并提示自【2027年1月1日起】，个人可能需对登记在其CNIC名下SIM卡的滥用行为承担责任，呼吁用户按期完成核验以避免法律后果。",
+    "importance": "中"
+  },
+  {
+    "source": "ProPakistani",
+    "title": "PTA Issues Final Warning for All Mobile Phone Users",
+    "url": "https://propakistani.pk/2026/12/18/pta-issues-final-warning-for-all-mobile-phone-users/",
+    "date": "2026-12-18",
+    "summary_zh": "巴基斯坦电信管理局（PTA）发布公开提示，要求全国手机用户【在2026年12月31日前】核查并验证登记在其CNIC名下的所有SIM卡。自【2027年1月1日起】，若这些SIM卡被他人滥用，登记人可能需承担责任。PTA表示，每张在用的SIM卡都必须登记在实际用户本人CNIC名下，并提醒用户确认名下SIM卡仅由本人或家庭成员使用。核查方式有两种：将13位CNIC号码（不含连字符）发送短信至668，或访问cnic.sims.pk查看各网络下的SIM卡数量；如发现未知或未经授权的号码，应通过运营商授权客服中心或加盟店更正记录。该提示发布之际，PTA正加大打击SIM卡滥用力度，近期已【封停近600万张SIM卡】，并计划减少单个CNIC可持有的SIM卡数量。",
+    "importance": "中"
+  },
+  {
+    "source": "TechJuice",
+    "title": "PTA Set to Announce Decision on Ufone-Telenor Merger on Wednesday",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGZWejdOeGNzWXZscDhMM1FNb2dpWUVsZTVTSUsxX0sxamxUYzJrRHRWUWtFV1NyNTZTSWNJOWpoeXhNUWdDYks5ZGtIMzhyZXpfVUFnT3lTRzdWcjZLOW8xMVNkc3kzWXVNU3lMdXV2Z1gyZHMweXo1UXJhRDI2aWdxQjhYMXJyTDFUR0pjN0NRRmRMZ3c?oc=5",
+    "date": "2026-12-17",
+    "summary_zh": "据标题报道，巴基斯坦电信管理局（PTA）将于周三就【Ufone与Telenor的合并案】公布决定。该合并涉及巴基斯坦两大主流移动运营商，此前已进入监管审批阶段，PTA的裁决将决定交易能否推进。正文内容因网络访问限制未能获取，具体条款、金额及当事方表态暂无法确认。",
+    "importance": "高"
+  },
+  {
+    "source": "TechJuice",
+    "title": "PTA Delays Decision on Ufone–Telenor Merger Amid Spectrum Auction",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaUpYcWd5eHhqTjRDdjBnWGVtZ0FoM0U4SHhFS0x0a203YnBFc0dPa2FZT2FRMEJJbGFmX3FoTC1RXzY5dXJTYWdfNG5QZGctNlNpQmRKYVFNUUJfNTdzSW1TNmJjSVd3SWI5Z0F2VldhdWh0NVl5MTcwZjZBaFFFOUJVb1RxaUFjV2xITlpJbDM3MzNrSWc?oc=5",
+    "date": "2026-12-17",
+    "summary_zh": "该新闻标题显示，巴基斯坦电信管理局（PTA）在频谱拍卖背景下【推迟就Ufone与Telenor合并作出决定】。正文节选未包含实质内容，仅显示谷歌访问受限提示，无法获取更多细节，因此【合并决定的具体时间与依据条款】均未在正文中披露。",
+    "importance": "高"
+  },
+  {
+    "source": "TechJuice",
+    "title": "PTA Marks Commencement of Pakistan’s First IoT LPWAN Network",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR3ZoNlVpNHltRmc3ZzFRaGh0bUxHX2oxbWlqbEZPcFVPUHZMeXNxcmdTRFBwR0RUTkcwYWxxLVc4YVVMMnNLSmtFXzdTTkZmZjNjR0M2aktOeUxJNmlOLW16ZE5MMFEzQUFTMERteTJuWENvVFB1X25XRWlmR1Itb2JHSTVKTGozU0tzRnpn?oc=5",
+    "date": "2026-12-16",
+    "summary_zh": "据标题信息，巴基斯坦电信管理局（PTA）对【巴基斯坦首个物联网LPWAN网络】的启动表示关注，该网络属于【低功耗广域网】类别，用于承载物联网连接。标题未披露运营主体、覆盖范围、时间节点及资费等信息。",
+    "importance": "中"
+  },
+  {
+    "source": "BusinessRecorder",
+    "title": "SBP flags sustainable FX inflows as key challenge for Pakistan",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSGJRekhaSWRSRmhRY3JzYkczZ3hiNHdIV1Z4Z2lGSE9SdVFNLTFIRmQ2MzZ1VmJGb2dwOGpYYTNOdi1VdFN4VGdhOTNnVXFIU0d2azJqRzlYZlZnVnBnbVRHTGtmbl81Q1otMnpqWEFVZG9XZGRsMmk4OURyaldOX2JtdUFCaEE1dEdBQXdjZk91NjhRU0xPUndfeTdhTmFyTlptNNIBVkFVX3lxTFB4M0JFZTdVdzdtcDNocTg3OW1zQ3NoWElHWGFxVnR3VUdUNDYxdXFXUjRwcTdJaG0yTTJlM3pxU2VVOVlBWWNpZS1wSzBGUTMwVkhmaG53?oc=5",
+    "date": "2026-12-18",
+    "summary_zh": "巴基斯坦国家银行（SBP）指出，【可持续的外汇流入】是巴基斯坦面临的关键挑战，并将这一问题列为当前需要重点应对的事项。",
+    "importance": "中"
+  },
+  {
+    "source": "ProPakistani",
+    "title": "SBP Makes Pakistan’s Economic Data Easier to Find With New Portal",
+    "url": "https://propakistani.pk/2026/12/18/sbp-makes-pakistans-economic-data-easier-to-find-with-new-portal/",
+    "date": "2026-12-18",
+    "summary_zh": "巴基斯坦国家银行（SBP）在【2026年巴基斯坦经济全国会议】上推出“巴基斯坦经济数据矩阵”免费在线平台，汇集【550多个经济及社会经济数据集】，覆盖【14个主要行业和85个子行业】，数据来自约170家联邦、省级及国际机构。用户可按关键词搜索，或按行业、子行业、来源机构和JEL分类筛选，每条结果直接链接至官方数据源、出版物或交互式仪表盘，平台还提供元数据与数据编制指南，说明数字背后的定义与方法。搜索结果可分享，完整矩阵可下载，SBP称这些功能也使平台具备基于AI的数据检索、核验与分析能力。该平台旨在为研究人员、学生、学者、政策制定者、金融分析师和记者提供统一入口，SBP表示将定期更新，平台网址为datamatrix.sbp.org.pk，链接亦见于SBP的EasyData门户。",
+    "importance": "中"
+  },
+  {
+    "source": "Dawn",
+    "title": "SBP launches Economic Data Matrix",
+    "url": "https://www.dawn.com/news/2052309/sbp-launches-economic-data-matrix",
+    "date": "2026-12-19",
+    "summary_zh": "巴基斯坦国家银行（SBP）于周五在卡拉奇推出【巴基斯坦经济数据矩阵】，这是一个可检索的单一平台，汇集来自国内和国际来源的巴基斯坦经济及社会经济数据集。该举措属于SBP在【“SBP Vision 2028”战略规划】下推动官方统计现代化、扩大数据可及性的工作。平台整合了来自约170家机构（包括联邦和省级机构及国际组织）的【550多个数据集】，覆盖14个主要行业和85个子行业。用户可按关键词检索，并按行业、子行业、发布机构及JEL分类筛选，直接访问官方数据源、出版物和交互式仪表板；平台还提供元数据与数据编制指南，并具备搜索结果分享和完整矩阵下载功能，使其具备人工智能就绪特性，便于数据检索、核验、研究与分析。SBP新闻稿称，该举措旨在为研究人员、学生、学术界、政策制定者、金融分析师和记者提供单一数据门户，促进基于证据的研究与分析。",
+    "importance": "中"
+  },
+  {
+    "source": "TechJuice",
+    "title": "SBP Launches Portal With Over 550 Pakistan Economic Datasets",
+    "url": "https://www.techjuice.pk/sbp-launches-portal-with-over-550-pakistan-economic-datasets/",
+    "date": "2026-12-18",
+    "summary_zh": "巴基斯坦国家银行（SBP）于12月18日在其【2026年巴基斯坦经济全国会议】上宣布推出“巴基斯坦经济数据矩阵”，这是一个免费在线平台，通过单一可检索门户提供【超过550个经济及社会经济数据集】。该平台覆盖【14个主要行业和85个子行业】，汇集约170家联邦、省级及国际机构的信息，用户可按关键词搜索，或按行业、子行业、来源机构及JEL分类筛选，每条结果均提供官方数据源、出版物和交互式仪表板的直接链接。平台还包含元数据与数据编制指南，说明统计定义与方法，并支持结果分享和完整数据矩阵下载。SBP表示，该平台旨在支持基于人工智能的数据检索、验证与分析，并将定期更新，访问地址为datamatrix.sbp.org.pk，链接亦可通过央行EasyData门户获取。",
+    "importance": "中"
+  },
+  {
+    "source": "TechJuice",
+    "title": "SBP Deputy Governor Flags Forex Inflows as Core Economic Test",
+    "url": "https://www.techjuice.pk/sbp-deputy-governor-flags-forex-inflows-as-core-economic-test/",
+    "date": "2026-12-18",
+    "summary_zh": "巴基斯坦国家银行（SBP）副行长萨利姆·乌拉于周五表示，通过出口、侨汇和外国投资实现【可持续的外汇流入】是经济的核心挑战，并强调需推进改革以强化外部部门。SBP当天举办为期一天的“2026年巴基斯坦经济全国会议”，主题为【强化货币政策有效性与外部部门可持续性】，该会议是【2026-2029年研究议程】下的旗舰项目。乌拉在开幕主旨演讲中指出，根本挑战在于提升经济可持续创造外汇流入的能力，并称政策与监管重点已转向通过更高出口、侨汇和外资提高流入，政府与SBP正推进改革以降低营商成本、简化外汇监管。哈佛大学教授、前IMF首席经济学家肯尼斯·罗格夫线上发言称，预算赤字上升、公共债务、地缘政治紧张及人工智能投资激增使实际利率可能【更长时间维持高位】，高债务水平威胁可持续增长与通胀。IMF财政事务部副主任赛义德·穆罕默德·阿里·阿巴斯主持第二场会议，论文聚焦资本流动、外商直接投资、出口竞争力及外部账户可持续性。",
+    "importance": "中"
+  },
+  {
+    "source": "TechJuice",
+    "title": "PTA Marks Commencement of Pakistan’s First IoT LPWAN Network",
+    "url": "https://www.techjuice.pk/pta-marks-commencement-of-pakistans-first-iot-lpwan-network/",
+    "date": "2026-12-18",
+    "summary_zh": "巴基斯坦电信管理局（PTA）在伊斯兰堡总部举行仪式，宣布由PTA持牌运营商Dynasys Networks（私人）有限公司建设的【巴基斯坦首个物联网低功耗广域网（LPWAN）】正式启动。PTA主席哈菲兹·乌尔·拉赫曼少将（退役）与合规与执法委员哈瓦尔·西迪克·霍哈尔博士、Dynasys首席执行官及团队、PTA高级官员出席。主席强调物联网对经济增长和数字化转型的重要性，称PTA正致力于构建有利于物联网应用的生态体系，并强调推动物联网设备本地制造。Dynasys首席执行官表示，公司于2023年获得PTA牌照，2024年将全部系统基础设施本地化，并宣布计划在【2027年将网络覆盖城市从200个翻倍至400个】。仪式上，PTA卫星司司长伊克拉姆·乌尔·哈克向Dynasys颁发启动证书。该网络预计将支持智慧城市、农业、公用事业和工业自动化等领域的物联网应用。",
+    "importance": "中",
+    "dup_of": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR3ZoNlVpNHltRmc3ZzFRaGh0bUxHX2oxbWlqbEZPcFVPUHZMeXNxcmdTRFBwR0RUTkcwYWxxLVc4YVVMMnNLSmtFXzdTTkZmZjNjR0M2aktOeUxJNmlOLW16ZE5MMFEzQUFTMERteTJuWENvVFB1X25XRWlmR1Itb2JHSTVKTGozU0tzRnpn?oc=5"
+  },
+  {
     "source": "PTA",
     "title": "PTA Completes Three-Phase Telecom Quality Assessment Survey Across Sindh",
     "url": "https://www.pta.gov.pk/category/pta-completes-three-phase-telecom-quality-assessment-survey-across-sindh-773756610-2026-12-16",
