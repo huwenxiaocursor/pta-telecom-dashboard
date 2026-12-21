@@ -11303,3 +11303,40 @@ Call log:
 [2026-12-21 10:13:37]   Injected 881 items into index.html
 [2026-12-21 10:13:37] News update complete
 [2026-12-21 10:13:37] ==================================================
+[2026-12-21 10:16:36] ==================================================
+[2026-12-21 10:16:36] News update started
+[2026-12-21 10:16:36] Cache: 1218 existing items
+[2026-12-21 10:16:39] Fetching PTA official [新闻稿] …
+[2026-12-21 10:17:00]   PTA official [新闻稿]: 45 items found
+[2026-12-21 10:17:00] Fetching PTA official [新闻/更新] …
+[2026-12-21 10:18:01]   PTA 官网 [新闻/更新] 抓取失败：Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.pta.gov.pk/category/news-updates", waiting until "networkidle"
+
+[2026-12-21 10:18:01] Fetching PTA official [公告] …
+[2026-12-21 10:19:01]   PTA 官网 [公告] 抓取失败：Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.pta.gov.pk/category/public-notices", waiting until "networkidle"
+
+[2026-12-21 10:19:02] Fetching Google News [PTA] …
+[2026-12-21 10:19:08]   Google News [PTA]: 36 items found（取最新 20 条）
+[2026-12-21 10:19:08]     非目标来源已跳过：PhoneWorld×10、UrduPoint×10、Digital Pakistan×3、ARYnews.tv×3、Bloom Pakistan×3、Geo News×2、The Express Tribune×2、247news.com.pk×2
+[2026-12-21 10:19:09] Fetching Google News [SBP] …
+[2026-12-21 10:19:13]   Google News [SBP]: 15 items found（取最新 15 条）
+[2026-12-21 10:19:13]     非目标来源已跳过：Investify×4、The Express Tribune×3、Pkrevenue.com×3、Geo News×2、Profit by Pakistan Today×2、UrduPoint×2、Mettis Global×1、sabahnews.net×1
+[2026-12-21 10:19:14] Fetching ProPakistani via WP REST API …
+[2026-12-21 10:19:19]   ProPakistani: 3 items found
+[2026-12-21 10:19:20] Fetching Dawn RSS …
+[2026-12-21 10:19:25]   Dawn: 1 items found
+[2026-12-21 10:19:26] Fetching Business Recorder RSS …
+[2026-12-21 10:19:29]   Business Recorder: 0 items found
+[2026-12-21 10:19:30] Fetching TechJuice via WP REST API …
+[2026-12-21 10:19:35]   TechJuice: 5 items found
+[2026-12-21 10:19:36] New items: 20
+[2026-12-21 10:19:36]   同日同标题去重: 20 → 1 条（省下 19 次摘要调用）
+[2026-12-21 10:19:36]   Summarising: Your Extra SIMs May Be Next: PTA Eyes Cut in Voice SIM Limit …
+[2026-12-21 10:20:01]     ! 日期不符：原标 2026-12-18，原文为 2026-11-14 → 以原文为准
+[2026-12-21 10:20:05] Cache saved: 1219 total items
+[2026-12-21 10:20:06]   Injected 881 items into index.html
+[2026-12-21 10:20:06] News update complete
+[2026-12-21 10:20:06] ==================================================
