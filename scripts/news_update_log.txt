@@ -11268,3 +11268,38 @@ Call log:
 [2026-12-21 09:35:52]   Injected 880 items into index.html
 [2026-12-21 09:35:52] News update complete
 [2026-12-21 09:35:52] ==================================================
+[2026-12-21 10:11:45] ==================================================
+[2026-12-21 10:11:45] News update started
+[2026-12-21 10:11:45] Cache: 1218 existing items
+[2026-12-21 10:11:47] Fetching PTA official [新闻稿] …
+[2026-12-21 10:11:58]   PTA official [新闻稿]: 45 items found
+[2026-12-21 10:11:58] Fetching PTA official [新闻/更新] …
+[2026-12-21 10:12:59]   PTA 官网 [新闻/更新] 抓取失败：Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.pta.gov.pk/category/news-updates", waiting until "networkidle"
+
+[2026-12-21 10:12:59] Fetching PTA official [公告] …
+[2026-12-21 10:13:11]   PTA 官网 [公告] 抓取失败：Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.pta.gov.pk/category/public-notices
+Call log:
+  - navigating to "https://www.pta.gov.pk/category/public-notices", waiting until "networkidle"
+
+[2026-12-21 10:13:12] Fetching Google News [PTA] …
+[2026-12-21 10:13:12]   FETCH ERROR [https://news.google.com/rss/search?q=PTA+Pakistan+telecom+when:14d&hl=en-PK&gl=PK&ceid=PK:en]: curl exit 6: curl: (6) Could not resolve host: news.google.com
+[2026-12-21 10:13:13] Fetching Google News [SBP] …
+[2026-12-21 10:13:13]   FETCH ERROR [https://news.google.com/rss/search?q=SBP+Pakistan+monetary+policy+when:14d&hl=en-PK&gl=PK&ceid=PK:en]: curl exit 6: curl: (6) Could not resolve host: news.google.com
+[2026-12-21 10:13:14] Fetching ProPakistani via WP REST API …
+[2026-12-21 10:13:14]   FETCH ERROR [https://propakistani.pk/wp-json/wp/v2/posts?per_page=20&page=1&after=2026-11-21T00:00:00&_fields=title,link,date]: curl exit 6: curl: (6) Could not resolve host: propakistani.pk
+[2026-12-21 10:13:14]   ProPakistani: 0 items found
+[2026-12-21 10:13:15] Fetching Dawn RSS …
+[2026-12-21 10:13:17]   Dawn: 1 items found
+[2026-12-21 10:13:18] Fetching Business Recorder RSS …
+[2026-12-21 10:13:29]   Business Recorder: 0 items found
+[2026-12-21 10:13:30] Fetching TechJuice via WP REST API …
+[2026-12-21 10:13:35]   TechJuice: 5 items found
+[2026-12-21 10:13:36] New items: 2
+[2026-12-21 10:13:36]   同日同标题去重: 2 → 0 条（省下 2 次摘要调用）
+[2026-12-21 10:13:36]   ~ 部分来源连接失败（3 次网络错误），其余来源正常
+[2026-12-21 10:13:36] Cache saved: 1218 total items
+[2026-12-21 10:13:37]   Injected 881 items into index.html
+[2026-12-21 10:13:37] News update complete
+[2026-12-21 10:13:37] ==================================================
