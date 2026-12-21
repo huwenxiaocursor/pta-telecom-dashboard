@@ -11232,3 +11232,39 @@ Call log:
 [2026-12-20 09:30:00]   Injected 880 items into index.html
 [2026-12-20 09:30:00] News update complete
 [2026-12-20 09:30:00] ==================================================
+[2026-12-21 09:33:29] ==================================================
+[2026-12-21 09:33:29] News update started
+[2026-12-21 09:33:29] Cache: 1217 existing items
+[2026-12-21 09:33:31] Fetching PTA official [新闻稿] …
+[2026-12-21 09:33:41]   PTA official [新闻稿]: 45 items found
+[2026-12-21 09:33:41] Fetching PTA official [新闻/更新] …
+[2026-12-21 09:33:51]   PTA official [新闻/更新]: 0 items found
+[2026-12-21 09:33:52] Fetching PTA official [公告] …
+[2026-12-21 09:34:01]   PTA official [公告]: 0 items found
+[2026-12-21 09:34:02] Fetching Google News [PTA] …
+[2026-12-21 09:34:09]   Google News [PTA]: 36 items found（取最新 20 条）
+[2026-12-21 09:34:09]     非目标来源已跳过：UrduPoint×10、PhoneWorld×9、Digital Pakistan×3、ARYnews.tv×3、Bloom Pakistan×3、Geo News×2、The Express Tribune×2、247news.com.pk×2
+[2026-12-21 09:34:10] Fetching Google News [SBP] …
+[2026-12-21 09:34:13]   Google News [SBP]: 15 items found（取最新 15 条）
+[2026-12-21 09:34:13]     非目标来源已跳过：Investify×4、The Express Tribune×3、Pkrevenue.com×3、Geo News×2、Profit by Pakistan Today×2、UrduPoint×2、Mettis Global×1、Aaj TV×1
+[2026-12-21 09:34:14] Fetching ProPakistani via WP REST API …
+[2026-12-21 09:34:23]   ProPakistani WP API returned non-JSON (likely still blocked)
+[2026-12-21 09:34:23]   ProPakistani: 0 items found
+[2026-12-21 09:34:24] Fetching Dawn RSS …
+[2026-12-21 09:34:29]   Dawn: 1 items found
+[2026-12-21 09:34:30] Fetching Business Recorder RSS …
+[2026-12-21 09:34:50]   FETCH ERROR [https://www.brecorder.com/feeds/business]: curl exit 28: curl: (28) Resolving timed out after 20001 milliseconds
+[2026-12-21 09:34:50]   Business Recorder: 0 items found
+[2026-12-21 09:34:51] Fetching TechJuice via WP REST API …
+[2026-12-21 09:35:06]   FETCH ERROR [https://www.techjuice.pk/wp-json/wp/v2/posts?per_page=20&page=1&after=2026-11-21T00:00:00&_fields=title,link,date]: curl exit 28: curl: (28) Resolving timed out after 15001 milliseconds
+[2026-12-21 09:35:06]   TechJuice: 0 items found
+[2026-12-21 09:35:07] New items: 21
+[2026-12-21 09:35:07]   同日同标题去重: 21 → 1 条（省下 20 次摘要调用）
+[2026-12-21 09:35:07]   Summarising: PTA Reviews Telecom Service Quality in Karachi, Directs Operators to A …
+[2026-12-21 09:35:22]   FETCH ERROR [https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUVJlOGNZSy0wSnh1cXNnaVhGTGZ4QWRaYW13SXMtVnB3eENNdVVjd3FTb2pfYWdWaENYX1VlMFZQdmlVaDBOcUc3VXdaV0Fja2owRGRMUmZfMEJ6VTFmWTE2XzItc1pMc1lLRHM2NG1EVzBHNlA5VExjVk12eWJXMmFZQnFybklDdmpqTl9uQlRFcE53aWFMUnhZQ0FHTmsxRERRVmpMYzRhRWhuTzloZ2NGWGQxT040?oc=5]: curl exit 28: curl: (28) Resolving timed out after 15000 milliseconds
+[2026-12-21 09:35:45]     ! no article text — title-only summary (may be unreliable)
+[2026-12-21 09:35:51]   ~ 部分来源连接失败（3 次网络错误），其余来源正常
+[2026-12-21 09:35:51] Cache saved: 1218 total items
+[2026-12-21 09:35:52]   Injected 880 items into index.html
+[2026-12-21 09:35:52] News update complete
+[2026-12-21 09:35:52] ==================================================
