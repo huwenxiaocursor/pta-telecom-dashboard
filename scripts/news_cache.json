@@ -1,5 +1,47 @@
 [
   {
+    "source": "TechJuice",
+    "title": "Internet and Mobile Services Disrupted in Peshawar and Other Parts of KP",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMDlPcGdNdDVJS0ZSYmtXbnUxOTROekJIa2FQRzdycmNsT2tMeTN6eldwdkJXQ1FvcW5HN3ZzWkoycHVVNHo2TVk4VmswcHAyajBVcnNLNDJCNFdlTl92UjVDeUhDaTJPc0xibHBiam5hVUxtdTN0WUpqOUozTjNvQUJiZ2JGekVqZWhMR3NxbXVqMTNpYU12bThqLU8xT0E?oc=5",
+    "date": "2026-10-12",
+    "summary_zh": "据BBC和全球互联网监测机构NetBlocks报道，开伯尔-普什图省（KP）白沙瓦及其他城市周日出现手机信号和互联网服务中断，居民与媒体通信受阻。NetBlocks在X平台发文称，其网络数据显示该省部分地区【互联网连接出现重大中断】。当地用户反映移动数据和Wi-Fi均无法使用，Wi-Fi于周一恢复，但移动数据是否恢复尚不明确。巴基斯坦电信管理局（PTA）和内政部均未公开解释此次中断原因，也未说明是否波及受影响地区以外。上周也曾出现类似中断：在PTI领导的游行预定抵达白沙瓦的周四，当地大范围手机和互联网服务被暂停，暂停自周三夜间开始且未作公开宣布。一名PTA官员向媒体确认，该局是【依据上级部门指令】采取行动，称措施为临时性、属游行期间的安全预防，并称内政部指令于周三夜间下达。",
+    "importance": "中"
+  },
+  {
+    "source": "ProPakistani",
+    "title": "SBP Reserves Surge by $703 Million",
+    "url": "https://propakistani.pk/2026/12/24/sbp-reserves-surge-by-703-million/",
+    "date": "2026-12-24",
+    "summary_zh": "巴基斯坦国家银行（SBP）公布数据显示，截至2026年12月18日当周，SBP外汇储备【增加7.03亿美元至225.5亿美元】。此次跳升源于国际货币基金组织（IMF）在扩展基金便利（EFF）和韧性与可持续性便利（RSF）项下【拨付12亿美元】，当周外债偿付吸收了部分流入，净增7.03亿美元。巴基斯坦【总流动性外汇储备升至276.3亿美元】，其中商业银行净外汇储备为50.77亿美元，略低于前一周的50.9亿美元。此前一周SBP储备为218.5亿美元，当周仅增2.31亿美元；最新水平较IMF对本财年预测的218.4亿美元高出逾7亿美元。",
+    "importance": "中"
+  },
+  {
+    "source": "ProPakistani",
+    "title": "Jazz Brings Connectivity and Digital Financial Services to Islamabad Airport’s International Arrivals",
+    "url": "https://propakistani.pk/2026/12/24/jazz-brings-connectivity-and-digital-financial-services-to-islamabad-airports-international-arrivals/",
+    "date": "2026-12-24",
+    "summary_zh": "巴基斯坦领先连接服务商Jazz与巴基斯坦机场管理局（PAA）合作，在伊斯兰堡机场国际到达大厅设立【Jazz Facilitation Centre】并举行启用仪式。该中心为抵达旅客提供Jazz移动连接服务、客户支持，以及为符合条件的客户开通【JazzCash移动钱包】，将多项数字服务集中于单一触点。该举措面向海外巴基斯坦人和国际访客，使其落地后即可与亲友保持联系、使用数字服务并更便利地安排后续行程。Jazz GSM分销与渠道规划负责人Rizwan Fazal表示，连接是旅行体验的重要组成部分，与PAA的合作让数字服务更贴近旅客，通过扩展关键客户触点提升连接可及性。",
+    "importance": "中"
+  },
+  {
+    "source": "Dawn",
+    "title": "IMF says Middle East war has slowed Pakistan's economic recovery, calls for pursuing structural reforms",
+    "url": "https://www.dawn.com/news/2053426/imf-says-middle-east-war-has-slowed-pakistans-economic-recovery-calls-for-pursuing-structural-reforms",
+    "date": "2026-12-24",
+    "summary_zh": "国际货币基金组织（IMF）驻巴代表马希尔·比尼奇在可持续发展政策研究所（SDPI）主办的专题报告会上表示，受中东战争全球外溢影响，巴基斯坦经济复苏步伐放缓，【主权收益率今年大幅上升】、政府借贷成本增加，能源价格高企，需推进结构性改革以维持增长。他称巴增长已恢复、经常账户接近平衡，财政与外部缓冲重建降低了主权风险，但结构性弱点仍制约生产率与投资；全球增长预计从2025年的3.5%放缓至2026年的3.1%，2027年回升至3.4%。在扩展基金便利（EFF）第四次审查和韧性可持续便利（RSF）第三次审查中，巴方【7项量化绩效标准中6项达标】、6项指示性目标中5项、13项结构性基准中12项达标。SDPI负责人指出巴在以往IMF项目中未落实改革。",
+    "importance": "中",
+    "dup_of": "https://www.dawn.com/news/2053426/imf-says-middle-east-war-has-slowed-pakistans-economic-recovery"
+  },
+  {
+    "source": "TechJuice",
+    "title": "SBP Foreign Exchange Reserves Rise by $703 Million",
+    "url": "https://www.techjuice.pk/sbp-foreign-exchange-reserves-rise-by-703-million/",
+    "date": "2026-12-24",
+    "summary_zh": "据巴基斯坦国家银行（SBP）最新数据，截至2026年12月18日当周，SBP持有的外汇储备【增加7.03亿美元至225.5亿美元】。此次周度增长源于国际货币基金组织（IMF）在扩展基金便利（EFF）和韧性与可持续性便利（RSF）项目下【拨付12亿美元】，但部分资金被外债偿还吸收。巴基斯坦【外汇储备总额升至276.3亿美元】，高于前一周的269.4亿美元，其中SBP持有225.5亿美元，商业银行持有50.8亿美元。此次增长使SBP储备较IMF对本财年预测的218.4亿美元高出逾7亿美元。",
+    "importance": "中",
+    "dup_of": "https://propakistani.pk/2026/12/24/sbp-reserves-surge-by-703-million/"
+  },
+  {
     "source": "BusinessRecorder",
     "title": "5G delivers 120Mbps download speed, but network availability remains just 6pc: PTA",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY3RYZnhHSVNfUHVIeGRUOVVjTXhWeUpCTzlwSWZ2MmtLaDNidmFFMWtGeUhadTVLTkV5UjZXLTZXTzk2a0JOdXZtRzJMSF92SmhYSHM0akJmMWVFWGhyUHh0S1Z5ODBTWE5EV1ZvS2hXdEM5WnhEWFdONXFodGd0TGR6U1N1N3dPQmFtcEZTMkFBWWFjc0ZCbVI0T2RoSTRfNnlVM2xRa0NrTjVFWkxFM1kzV2pYdE02N1MwetIBVkFVX3lxTE9kbEJvcEJkdDhSQ0J0TFdDck9Ed1Y4MTNqWGh4UTFueTVGZ2QwVVU2NS1GSHB6WExnSG92TThZbEZKZXFrWFNIX05Samt6NnN3dFRwVmln?oc=5",
