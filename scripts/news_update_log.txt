@@ -11490,3 +11490,34 @@ Call log:
 [2026-12-25 09:02:19]   Injected 897 items into index.html
 [2026-12-25 09:02:19] News update complete
 [2026-12-25 09:02:19] ==================================================
+[2026-12-26 09:00:52] ==================================================
+[2026-12-26 09:00:52] News update started
+[2026-12-26 09:00:52] Cache: 1238 existing items
+[2026-12-26 09:01:20] Fetching PTA official [新闻稿] …
+[2026-12-26 09:01:53]   PTA official [新闻稿]: 45 items found
+[2026-12-26 09:01:53] Fetching PTA official [新闻/更新] …
+[2026-12-26 09:02:25]   PTA official [新闻/更新]: 0 items found
+[2026-12-26 09:02:25] Fetching PTA official [公告] …
+[2026-12-26 09:02:32]   PTA official [公告]: 0 items found
+[2026-12-26 09:02:33] Fetching Google News [PTA] …
+[2026-12-26 09:02:59]   FETCH ERROR [https://news.google.com/rss/search?q=PTA+Pakistan+telecom+when:14d&hl=en-PK&gl=PK&ceid=PK:en]: curl exit 28: curl: (28) Connection timed out after 26266 milliseconds
+[2026-12-26 09:03:00] Fetching Google News [SBP] …
+[2026-12-26 09:03:03]   Google News [SBP]: 12 items found（取最新 12 条）
+[2026-12-26 09:03:03]     非目标来源已跳过：Pkrevenue.com×4、Geo News×2、The Express Tribune×2、Investify×2、Pakistan Observer×2、Mettis Global×1、The Friday Times×1、Minute Mirror×1
+[2026-12-26 09:03:04] Fetching ProPakistani via WP REST API …
+[2026-12-26 09:03:32]   FETCH ERROR [https://propakistani.pk/wp-json/wp/v2/posts?per_page=20&page=5&after=2026-11-26T00:00:00&_fields=title,link,date]: curl exit 28: curl: (28) Resolving timed out after 25028 milliseconds
+[2026-12-26 09:03:32]   ProPakistani: 2 items found
+[2026-12-26 09:03:33] Fetching Dawn RSS …
+[2026-12-26 09:03:33]   Dawn: 1 items found
+[2026-12-26 09:03:34] Fetching Business Recorder RSS …
+[2026-12-26 09:03:35]   Business Recorder: 0 items found
+[2026-12-26 09:03:36] Fetching TechJuice via WP REST API …
+[2026-12-26 09:19:16]   FETCH ERROR [https://www.techjuice.pk/wp-json/wp/v2/posts?per_page=20&page=3&after=2026-11-26T00:00:00&_fields=title,link,date]: curl exit 28: curl: (28) Connection timed out after 937231 milliseconds
+[2026-12-26 09:19:16]   TechJuice: 1 items found
+[2026-12-26 09:19:17] New items: 11
+[2026-12-26 09:19:17]   同日同标题去重: 11 → 0 条（省下 11 次摘要调用）
+[2026-12-26 09:19:17]   ~ 部分来源连接失败（3 次网络错误），其余来源正常
+[2026-12-26 09:19:17] Cache saved: 1238 total items
+[2026-12-26 09:19:18]   Injected 897 items into index.html
+[2026-12-26 09:19:18] News update complete
+[2026-12-26 09:19:18] ==================================================
