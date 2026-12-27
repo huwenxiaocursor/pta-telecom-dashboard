@@ -11521,3 +11521,57 @@ Call log:
 [2026-12-26 09:19:18]   Injected 897 items into index.html
 [2026-12-26 09:19:18] News update complete
 [2026-12-26 09:19:18] ==================================================
+[2026-12-27 09:00:28] ==================================================
+[2026-12-27 09:00:28] News update started
+[2026-12-27 09:00:28] Cache: 1238 existing items
+[2026-12-27 09:00:29] Fetching PTA official [新闻稿] …
+[2026-12-27 09:16:00]   PTA 官网 [新闻稿] 抓取失败：Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.pta.gov.pk/category/press-releases", waiting until "networkidle"
+
+[2026-12-27 09:16:00] Fetching PTA official [新闻/更新] …
+[2026-12-27 09:16:07]   PTA official [新闻/更新]: 0 items found
+[2026-12-27 09:16:07] Fetching PTA official [公告] …
+[2026-12-27 09:16:38]   PTA official [公告]: 0 items found
+[2026-12-27 09:16:40] Fetching Google News [PTA] …
+[2026-12-27 09:17:05]   FETCH ERROR [https://news.google.com/rss/search?q=PTA+Pakistan+telecom+when:14d&hl=en-PK&gl=PK&ceid=PK:en]: curl exit 28: curl: (28) Resolving timed out after 25144 milliseconds
+[2026-12-27 09:17:06] Fetching Google News [SBP] …
+[2026-12-27 09:17:07]   Google News [SBP]: 14 items found（取最新 14 条）
+[2026-12-27 09:17:07]     非目标来源已跳过：Geo News×3、Pkrevenue.com×3、The Express Tribune×2、Investify×2、Pakistan Observer×2、The Friday Times×1、Minute Mirror×1、Associated Press Of Pakistan×1
+[2026-12-27 09:17:08] Fetching ProPakistani via WP REST API …
+[2026-12-27 09:17:12]   ProPakistani: 2 items found
+[2026-12-27 09:17:38] Fetching Dawn RSS …
+[2026-12-27 09:17:38]   Dawn: 2 items found
+[2026-12-27 09:17:39] Fetching Business Recorder RSS …
+[2026-12-27 09:17:40]   Business Recorder: 0 items found
+[2026-12-27 09:17:41] Fetching TechJuice via WP REST API …
+[2026-12-27 09:18:11]   TechJuice: 2 items found
+[2026-12-27 09:18:12] New items: 14
+[2026-12-27 09:18:12]   同日同标题去重: 14 → 6 条（省下 8 次摘要调用）
+[2026-12-27 09:18:12]   Summarising: Between SBP and IMF …
+[2026-12-27 09:22:08]   Browser fetch failed (https://news.google.com/rss/articles/CBMiSEFVX3lxTE4zbjZPR1JVS3FpYXMzZENsWWJwdGl5NEFpa01zR1N3OGlfbmltQTZ4RWRGV3NOd0N5UGpHMFlSV0VpTnFVUmM2Vw?oc=5): Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4zbjZPR1JVS3FpYXMzZENsWWJwdGl5NEFpa01zR1N3OGlfbmltQTZ4RWRGV3NOd0N5UGpHMFlSV0VpTnFVUmM2Vw?oc=5", waiting until "domcontentloaded"
+
+[2026-12-27 09:22:08]     ! no article text — title-only summary (may be unreliable)
+[2026-12-27 09:22:10]   Summarising: SBP Receives $1.2 Billion From IMF …
+[2026-12-27 09:39:47]   Browser fetch failed (https://news.google.com/rss/articles/CBMieEFVX3lxTFA1cHdQSjNWeDZGWGh6UTdEQjEwR0ZFVnlva2M2bkVfVlRJOGkyYzRsYU00SzNoaEtoQlBaLWdMMGJaWFp6Z1FXQVdab2k1TnJVeXpIa2pYa2lnMnZfS09sYmFJSkJzMFlkU0pOMUw0NHBrekVrdGlsT9IBfkFVX3lxTE95WEc0OTdqeExPRWxXLVhZbDNXQXNVVG90OTl0ajJNRVdhQzR6ZWdfZGE2dnNUaFlsRk5sOHFFYi1xVFdoZXNsVmdPbUxNN3BRQXNvb3ZobWV6bWRyU0V4OExSTmdZQk5DeElnd1VuV1pWMkNhX2lsSHlQTUlHUQ?oc=5): Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1cHdQSjNWeDZGWGh6UTdEQjEwR0ZFVnlva2M2bkVfVlRJOGkyYzRsYU00SzNoaEtoQlBaLWdMMGJaWFp6Z1FXQVdab2k1TnJVeXpIa2pYa2lnMnZfS09sYmFJSkJzMFlkU0pOMUw0NHBrekVrdGlsT9IBfkFVX3lxTE95WEc0OTdqeExPRWxXLVhZbDNXQXNVVG90OTl0ajJNRVdhQzR6ZWdfZGE2dnNUaFlsRk5sOHFFYi1xVFdoZXNsVmdPbUxNN3BRQXNvb3ZobWV6bWRyU0V4OExSTmdZQk5DeElnd1VuV1pWMkNhX2lsSHlQTUlHUQ?oc=5", waiting until "domcontentloaded"
+
+[2026-12-27 09:39:47]     ! no article text — title-only summary (may be unreliable)
+[2026-12-27 09:39:49]   Summarising: State Bank Keeps Pakistan’s Policy Rate Unchanged at 12% | Dawn News E …
+[2026-12-27 09:40:59]   FETCH ERROR [https://news.google.com/rss/articles/CBMiR0FVX3lxTE5iYWVHcnFzVU85dmlMVjhXYzlDTU00ZXR5S1BLVk1iOEl3cTBPXzA1VGVOMHdxRHhjTmtZakZYUWpHLTdTMjhB?oc=5]: Command '['curl', '-sS', '--connect-timeout', '15', '-L', '-H', 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36', '-H', 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8', '-H', 'Accept-Language: en-US,en;q=0.9', 'https://news.google.com/rss/articles/CBMiR0FVX3lxTE5iYWVHcnFzVU85dmlMVjhXYzlDTU00ZXR5S1BLVk1iOEl3cTBPXzA1VGVOMHdxRHhjTmtZakZYUWpHLTdTMjhB?oc=5']' timed out after 20 seconds
+[2026-12-27 09:41:12]   Summarising: Jazz’s Lead Over Ufone Shrinks to Just 831,000 Subscribers …
+[2026-12-27 09:41:14]   Summarising: Current Account and Savings Account ratio improves by 1pc in June 2026 …
+[2026-12-27 09:56:42]   Browser fetch failed (https://www.dawn.com/news/2054101/current-account-and-savings-account-ratio-improves-by-1pc-in-june-2026-from-dec-2025): Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://www.dawn.com/news/2054101/current-account-and-savings-account-ratio-improves-by-1pc-in-june-2026-from-dec-2025", waiting until "domcontentloaded"
+
+[2026-12-27 09:56:42]     ! no article text — title-only summary (may be unreliable)
+[2026-12-27 09:56:44]   Summarising: Pakistan’s Trade Deficit With Middle East Drops 20.67% …
+[2026-12-27 09:56:48]   ~ 部分来源连接失败（1 次网络错误），其余来源正常
+[2026-12-27 09:56:48] Cache saved: 1244 total items
+[2026-12-27 09:56:48]   Injected 900 items into index.html
+[2026-12-27 09:56:49] News update complete
+[2026-12-27 09:56:49] ==================================================
