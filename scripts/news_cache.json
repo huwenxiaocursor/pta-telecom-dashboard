@@ -1,5 +1,61 @@
 [
   {
+    "source": "TechJuice",
+    "title": "Pakistan’s Mobile Phone Imports Rise 27% to $1.9 Billion in FY26",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZWNpMXp3SEhZWUpkbElUVmhSN2VmNjdiOGtlLVl5RU11TGZfUHpPa1phS3VCQnVFX1VMN2JlTVRWUnZfY3NpMWN6OEtfV2ZiZFlhMkFHSlZSMkotdDNBVHVUYWxMQmxxYXpSaVdmOTNqd0NCR19RVkw2QWUwQXY3NWVWd0N6NGVmaDRnb2tSYkg?oc=5",
+    "date": "2026-11-16",
+    "summary_zh": "据巴基斯坦国家银行（SBP）2025-26财年年度经济报告，巴基斯坦【手机进口额增长27%至19亿美元】，上年为15亿美元；【电信设备进口增长28%至26.9亿美元】。报告称，进口增长主要受网络升级和电信基础设施扩张推动，运营商在5G推出前增加了光纤连接和国际带宽容量。报告援引巴基斯坦电信管理局（PTA）数据称，【国际带宽容量达17.2太比特每秒】，数据总消费量升至27727拍字节。同期，计算机编程、咨询和出版服务活动增加，推动信息通信业增长，【IT出口额升至46亿美元】，高于上一财年的38亿美元。报告指出，移动订阅和数据消费上升反映巴基斯坦向数字连接转型，随着5G服务预计推出，对先进电信设备和网络基础设施的需求可能进一步增加。",
+    "importance": "中"
+  },
+  {
+    "source": "TechJuice",
+    "title": "PTA Introduces New IoT Licensing Regime With Rs 100,000 Fee",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96amFzY2otejdCVGJyTU01YUViWUIzVVhuaE1ZQXFJTm1hYnVoMFJqQ0gwWV9wY3dQamtKOGQ1bDJJR09nc09OdVVFVFlvV2psWkdnVHUteHVpQ3RvckNPSVFaWVFGVkpINGc2RV9RUmNuQTly?oc=5",
+    "date": "2026-11-06",
+    "summary_zh": "巴基斯坦电信管理局（PTA）提出【2026年物联网与低功耗广域网（IoT-LPWAN）许可条例草案】，按商业运营、私有网络、研究沙盒和软件平台分设层级。核心为【五年期商业许可】，向第三方提供物联网服务者须申请，含不可退还的5000卢比处理费和【10万卢比初始许可费】，低于此前地区级框架的30万卢比。单一场所私有物联网网络须注册，费用1万卢比加5000卢比处理费，有效期五年；测试新概念的沙盒注册一年，费用2000卢比加1000卢比处理费；物联网平台与应用提供商须五年注册，费用1万卢比。Jazz、Zong及合并后的Ufone-Telenor等蜂窝运营商可凭现有频谱许可提供物联网服务，无需额外手续；共享短距离设备与超宽带频段设备、物联网设备进口商亦获豁免，但须符合型号核准要求。所有物联网运营商须通过PTA持牌本地接入提供商路由后端流量，包括卫星回传，经无牌运营商连接将自动吊销许可或注册。持牌运营商须在生效日起一年内启动服务并取得开工证书。",
+    "importance": "中"
+  },
+  {
+    "source": "TechJuice",
+    "title": "PTA Plans to Suspend Foreign eSIMs Used to Avoid Mobile Registration Taxes",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQUd4cl9TSnJxTWdFZWhTN0dlT0ItaVc0MUl0MEZNaF9hWnZ1dWdIMGoxRi11VTFURzdhV09GMXlUOWxySHB5anJ1YVhIZlo1V1RwZXBnMmtGTWhfSG9FWWJXTGtFRFBxNTJlRWRRelZjMDRhei0xYTZwYjFlcTVGVElEdEVlZTlYaVMtemI1bGNwdzJTeXA5anJobFcxZ241SWc?oc=5",
+    "date": "2026-12-08",
+    "summary_zh": "巴基斯坦电信管理局（PTA）正起草规则打击外国旅行eSIM，此类连接可让用户完全规避设备注册税。外国旅行eSIM网上售价低至250卢比，用户借此在未在PTA注册的手机上使用，而DIRBS系统下设备税可超过3.7万卢比。【2026年国际漫游条例草案】设定180天内90天的门槛，超限的外国eSIM将被视为永久漫游并面临停用。PTA列举了逃税、伪造来电、短信钓鱼和电商欺诈等风险。草案要求聚合商缴纳年度注册费和安全保证金，PTA正与NADRA合作对所有外国连接进行多因素用户核验，运营商须保留核验记录12个月。与此同时，Jazz、Zong、Telenor和Ufone用户报告Cloudflare的1.1.1.1停止解析域名，抓包部分证实ISP采用基于SNI的封锁来限制加密DNS流量。PTA已于2025年12月封锁Proton VPN和NordVPN。",
+    "importance": "高"
+  },
+  {
+    "source": "ProPakistani",
+    "title": "SBP Governor Predicts 3 Sectors to Revive Economy in 2027",
+    "url": "https://propakistani.pk/2026/12/28/sbp-governor-predicts-3-sectors-to-revive-economy-in-2027/",
+    "date": "2026-12-28",
+    "summary_zh": "巴基斯坦国家银行（SBP）行长贾米尔·艾哈迈德表示，巴经济已具备在不损害宏观稳定的前提下维持长期增长的条件，预计本财年GDP增速在【3.5%至4.5%之间】，接近4%，农业、工业和服务业均出现广泛复苏，FY26增速为3.7%。他强调增长需从消费转向投资、制造业和出口，预计经常账户赤字将控制在GDP的1%以下，即【25亿至30亿美元】，尽管进口将升至720亿美元。侨汇预计从去年的416亿美元增至【接近460亿美元】，商品出口从308亿美元增至335亿美元。中小企业贷款已从2024年的4910亿卢比增至约【1.3万亿卢比】，目标为2027年6月前达到1.5万亿卢比，另为中小企业出口商拨款3500亿卢比。",
+    "importance": "中"
+  },
+  {
+    "source": "Dawn",
+    "title": "Zong introduces Pakistan’s first 5G Fixed Wireless Access for areas without fibre optic network",
+    "url": "https://www.dawn.com/news/2054527/zong-introduces-pakistans-first-5g-fixed-wireless-access-for-areas-without-fibre-optic-network",
+    "date": "2026-12-29",
+    "summary_zh": "据《黎明报》12月29日报道，Zong在伊斯兰堡推出【巴基斯坦首个5G固定无线接入（FWA）】，面向光纤网络未覆盖地区提供高速互联网。Zong监管与政府关系负责人Shahid Razzaq表示，光纤网络成本高、铺设困难，且缺乏路权政策等监管限制制约了其扩张，新技术正转向无线连接。他介绍，该无线宽带设备将取代公司此前的4G设备，【单台FWA设备可同时为最多64名用户】提供高速互联网。Zong方面称，【90%的互联网用户没有固定宽带服务】，而无线互联网的覆盖和速度有限；近期频谱拍卖后5G和4G服务已扩展至更多地区和城市，企业与个人上网需求随之上升，铺设光纤耗时较长，先进无线技术是唯一解决方案。Zong官员还表示，其他电信运营商也将很快推出5G无线设备。",
+    "importance": "中"
+  },
+  {
+    "source": "TechJuice",
+    "title": "Textiles Contribute 58% to Pakistan’s Exports as Trade Deficit Widens",
+    "url": "https://www.techjuice.pk/textiles-contribute-58-to-pakistans-exports-as-trade-deficit-widens/",
+    "date": "2026-12-28",
+    "summary_zh": "据巴基斯坦统计局数据，2026年1月至11月巴基斯坦商品出口达【293.1亿美元】，其中纺织业贡献【170.9亿美元】，约占总出口的58%。出口总额同比增长3.7%，纺织出口增长2.9%；但进口增长17.1%至332.3亿美元，导致本财年前五个月商品贸易逆差扩大22.1%至【189.2亿美元】，出口收入仅覆盖约43%的进口支出。7月至11月纺织出口增长7.21%至83.8亿美元，成衣出口增13.65%，针织品增4.2%，棉纱在1月至10月增长30%；但针织品、床品和棉布出口下降1.5%至1.9%，合成纺织品出口降13.6%。大米出口增长35%至10.4亿美元，巴斯马蒂大米增62%；服务出口增长22%至46.7亿美元。报告指出出口商仍面临高能源成本、流动性紧张、退税延迟和产品多元化不足等问题，并提及印度与欧盟、美国、加拿大的拟议贸易安排可能削弱巴基斯坦的关税优势。",
+    "importance": "中"
+  },
+  {
+    "source": "TechJuice",
+    "title": "NADRA Says SBP, PTA and Banks Are 3 Years Late in Adopting Multi-Biometric Verification",
+    "url": "https://www.techjuice.pk/nadra-urges-sbp-pta-banks-to-end-fingerprint-only-verification/",
+    "date": "2026-12-28",
+    "summary_zh": "巴基斯坦联邦内政部长莫辛·纳克维已指示所有相关机构在【2027年1月31日前】提供替代性生物识别验证系统，以解决民众因仅依赖指纹核验而难以获取服务的问题。国家数据库与注册局（NADRA）呼吁停止依赖单一指纹验证，强调采用人脸识别和虹膜扫描系统确认身份，并表示相关法律和技术要求均已完成。NADRA称自【2024年3月起】一直敦促全国各机构采用替代方式，并多次要求巴基斯坦国家银行（SBP）、巴基斯坦电信管理局（PTA）及银行实施其提供的系统。该机构表示，尽管自身技术上已完全就绪，但多个国家机构仍未采用替代系统，民众遇到的困难并非源于其技术缺陷，而是相关机构拖延所致。",
+    "importance": "中"
+  },
+  {
     "source": "PTA",
     "title": "PTA Publishes Mobile Network Experience Benchmarking Report",
     "url": "https://www.pta.gov.pk/category/pta-publishes-mobile-network-experience-benchmarking-report-1292674430-2026-12-28",
