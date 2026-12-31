@@ -1,5 +1,29 @@
 [
   {
+    "source": "PTA",
+    "title": "PTA PUBLISHES QoS SURVEY RESULTS FOR Q3-2026: CITIES, FOCUSED AND RURAL AREAS, MOTORWAYS AND HIGHWAYS",
+    "url": "https://www.pta.gov.pk/category/pta-publishes-qos-survey-results-for-q3-2026:-cities,-focused-and-rural-areas,-motorways-and-highways-2061377-2026-12-31",
+    "date": "2026-12-30",
+    "summary_zh": "巴基斯坦电信管理局（PTA）于12月30日在伊斯兰堡公布【2026年第三季度（7月至9月）服务质量调查结果】，覆盖21个城市、11个重点区域、16个农村地区及10条高速公路与干道，共【58个调查区域】。调查依据《2021年蜂窝移动网络服务质量条例》，对全部蜂窝移动运营商在覆盖、移动宽带、语音和短信等许可关键绩效指标上进行评估。城市区域测试约2.3万次语音通话、2.3万条短信及16万个宽带样本；重点与农村区域测试8000次语音通话、8000条短信及4万个宽带样本；高速公路与干道测试2400次语音通话、2350条短信及2.5万个宽带样本，合计约【3.34万次语音通话、3.335万条短信及22.5万个宽带样本】。城市中Jazz和Zong在语音与短信表现较好，Zong在4G覆盖和上传速度领先，Jazz下载速度领先；重点区域Jazz下载与上传速度最快，Ufone在4G覆盖领先。完整报告已在PTA官网公开。",
+    "importance": "中"
+  },
+  {
+    "source": "TechJuice",
+    "title": "PTA Survey Exposes Major Mobile Network Gaps, Telenor Ranks Last in Pakistan",
+    "url": "https://www.techjuice.pk/pta-survey-exposes-major-mobile-network-gaps-telenor-ranks-last-in-pakistan/",
+    "date": "2026-12-30",
+    "summary_zh": "巴基斯坦电信管理局（PTA）发布【2026年第三季度服务质量调查】，覆盖21座城市并评估四大移动运营商。在PTA实测的10座城市中，运营商通过480项检查中的414项，【整体合规率86%】；在运营商自测的11座城市中通过528项中的524项，PTA复核后合规率达99%。Telenor在语音、短信和移动宽带方面表现垫底，在拉希姆亚尔汗仅通过12项指标中的6项，合规率50%，在塞赫万和洛拉莱为58%；Jazz与Zong在拉希姆亚尔汗、白沙瓦、迈尔西、恰夸尔和 Sukkur 均达100%合规。恰夸尔整体合规最高，48项中通过45项，洛拉莱最低，仅34项。下载速度方面，Jazz平均【29.4 Mbps】居首，Zong为26.8 Mbps，Ufone和Telenor分别为13.2 Mbps和11.9 Mbps；上传速度Zong最高达25.6 Mbps，Telenor仅6.5 Mbps。时延方面Zong最低为45毫秒，Telenor最高147毫秒，监管门槛为75毫秒。洛拉莱Jazz下载速度仅1.82 Mbps，低于4 Mbps最低要求，时延达677毫秒。",
+    "importance": "中"
+  },
+  {
+    "source": "TechJuice",
+    "title": "SBP Launches Portal With Over 550 Pakistan Economic Datasets",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOFB0T1lrUG5RNTdzQUctTjZlc2k3QWxMU1NYcVJ1eURUWDBNZVVqMFNjM2ZmYVZZLXlHUGxOcFBwSko3bjlfOHhYRW96ZGxFRk1Lang5RFplLTZiM1d2N0RFQ242ZWYzUE1sWXh4Nmp2dFhRd05YNThFdzQtOHdjQU5aMS1rV19EN1ZFamxydw?oc=5",
+    "date": "2026-12-19",
+    "summary_zh": "巴基斯坦国家银行（SBP）于12月18日在“2026年巴基斯坦经济全国会议”上宣布推出【巴基斯坦经济数据矩阵】平台，这是一个免费在线平台，通过单一可检索门户提供【超过550个经济及社会经济数据集】。该平台覆盖【14个主要行业和85个子行业】，汇集约170家联邦、省级及国际机构的信息，用户可按关键词搜索，或按行业、子行业、来源机构及JEL分类筛选，每条结果提供官方数据源、出版物和交互式仪表板的直接链接。平台还包含元数据与数据编制指南，说明统计定义与方法，支持分享搜索结果和下载完整数据矩阵，并设计用于支持基于人工智能的数据检索、验证与分析。SBP表示该平台将定期更新，用户可通过datamatrix.sbp.org.pk访问，链接亦见于央行EasyData门户。",
+    "importance": "中"
+  },
+  {
     "source": "ProPakistani",
     "title": "Pakistan’s Telecom Sector Is Quickly Building AI-Ready Data Centres",
     "url": "https://propakistani.pk/2026/12/29/pakistans-telecom-sector-is-quickly-building-ai-ready-data-centres/",
