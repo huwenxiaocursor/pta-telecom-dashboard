@@ -1,5 +1,69 @@
 [
   {
+    "source": "BusinessRecorder",
+    "title": "PTA proposes sharing of in-building mobile coverage systems",
+    "url": "https://www.brecorder.com/news/40456385/pta-proposes-sharing-of-in-building-mobile-coverage-systems",
+    "date": "2027-01-02",
+    "summary_zh": "巴基斯坦电信管理局（PTA）提出【强制共享楼宇内移动覆盖系统】，以改善全国商业和住宅建筑的室内信号覆盖。根据《2027年楼宇内解决方案（IBS）条例》草案，安装室内覆盖系统的移动运营商须以【公平、合理、非歧视（FRAND）商业条款】向竞争对手共享设施，且不得仅因申请方加入较晚而拒绝。草案提供三种部署模式：运营商主导、持牌电信基础设施及铁塔提供商主导的中立主机模式、楼宇业主主导。运营商须在【30个工作日内】通过PTA设立的在线IBS门户回应共享请求，逾期未回应将触发三次提醒，争议提交监管机构裁决。楼宇业主可自行进口设备，但须经PTA门户申请并附安装计划和技术规格，运营商须在30个工作日内提交技术可行性报告，PTA在收到反馈后5个工作日内作出决定。PTA邀请利益相关方于【2027年1月15日前】提交意见。",
+    "importance": "中"
+  },
+  {
+    "source": "ProPakistani",
+    "title": "Ufone and Telenor Could Soon Become Etisalat Pakistan",
+    "url": "https://propakistani.pk/2027/01/01/ufone-and-telenor-could-soon-become-etisalat-pakistan/",
+    "date": "2027-01-01",
+    "summary_zh": "据消息人士向ProPakistani透露，巴基斯坦电信管理局（PTA）已收到一份新申请，拟将Ufone与Telenor Pakistan合并后的移动业务统一更名为【“Etisalat Pakistan”】，目前PTA正在审查该名称的法律层面问题，尚未作出最终决定。此前公司曾申请更名为阿联酋Etisalat集团的全球品牌“e&”，Ufone董事会去年已批准，但政府因担忧运营商名称中去除“Pakistan”字样而介入；【2026年9月，私有化委员会指示PTA不予批准e&更名】，称此事涉及两国政府间承诺，只能由两国政府决定。新名称保留了“Pakistan”，回应了此前的主要关切。两家运营商于【2025年12月31日】在PTCL完成收购Telenor Pakistan全部股份后归属同一所有权，PTA于2026年4月2日就Telenor Pakistan并入PTML发出无异议证明，伊斯兰堡高等法院随后批准合并方案，Telenor Pakistan业务全部转入PTML并解散。合并后业务服务【超过7400万用户】。",
+    "importance": "高"
+  },
+  {
+    "source": "ProPakistani",
+    "title": "Zong Sets the Benchmark for Network Excellence in PTA’s Q3 2026 Quality of Service Survey",
+    "url": "https://propakistani.pk/2027/01/01/zong-sets-the-benchmark-for-network-excellence-in-ptas-q3-2026-quality-of-service-survey/",
+    "date": "2027-01-01",
+    "summary_zh": "巴基斯坦电信管理局（PTA）发布2026年第三季度服务质量调查结果，覆盖全国21个城市，Zong在4G网络覆盖、语音、上下行速率、时延、网页加载及短信等指标上表现突出，成为【唯一在全部21个受测城市达到PTA 4G信号强度基准】的运营商，并在PTA独立调查的10个城市中取得【98%的整体KPI合规率】，在上行速率及第三方应用下载速率、时延评估中亦居前列。Zong首席技术官毛伟亮表示，公司2026年全年在PTA各项QoS测试中均居首位，作为中国移动子公司，将持续投资网络现代化、智能基础设施与AI驱动优化，支撑通信、算力与智能三大核心业务。",
+    "importance": "中"
+  },
+  {
+    "source": "TechJuice",
+    "title": "The Reality of Pakistan’s 5G Rollout: 449 Towers Activated Only",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNODhmRWd2SFpXWldaLXNTRjBwZjNTQWJWYjd3ZWNWY18xemlTQ1hacmVKYWQ4YjJNUThaanZNRUtNVk0zcTlkVE9Ha0FmX3J1UUJ1Rk40YWZFVmRWa1VCbUpoSzRqeXZNZnJmNVVHb1o4c0lqQkZuVV9acnA4NHg5ZU5HdDVHSERmcGZ6cTNRTEs?oc=5",
+    "date": "2027-01-01",
+    "summary_zh": "据标题报道，巴基斯坦5G网络部署进展缓慢，【目前仅激活449座基站】。该报道聚焦巴基斯坦5G推广的现实状况，指出已投入运行的5G基站数量有限。正文内容因网络访问限制未能获取，除标题所载【449座基站】这一数字外，暂无更多关于运营商、时间节点、投资金额或监管表态的细节可供转述。",
+    "importance": "中"
+  },
+  {
+    "source": "BusinessRecorder",
+    "title": "SBP governor calls for export-led growth to break Pakistan’s boom-and-bust cycles",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS3ZMOTZmZXhYT2hPd29ISXdpb2NuVnNBNWVGNGpYVXEzc01SUHlmdkdIbk1FT25lTmh6ZGxGYUVpUm1jZHk4bnRWdjJQM2JpMEJEYlNHVnBfUmFxV0hfSFBfVEwtR1FwRFZHSjZueFlralNZR0pIX2RNdGpjV1VKQ1FIamh6R2I5REdrSmhnT0NhZUNNS1l4ekdMSG1lYU1DWjk4MzdlZ2NxWnpveHN2N0lwTUtPWG5ZLUZoR0FqWDhZWFdsT3dtQkVFNVg4ZjdJbjJ4NjEta2pzcXZZdnF5WNIBVkFVX3lxTE9iME8wc2JZeWxSSV92am9femdfVW1kWERRajcwUG5YSDdocUlXRDVKTUpOcGd5dWhmTFhnQi0xMEpibDl0cjNlU2JsNlVLWjBHaXRFeXdB?oc=5",
+    "date": "2026-11-18",
+    "summary_zh": "巴基斯坦国家银行（SBP）行长贾米尔·艾哈迈德于11月18日（周三）表示，需要【以出口为导向的增长】来打破巴基斯坦反复出现的【繁荣—萧条周期】。该报道发布于2026年11月18日，标题为《SBP行长呼吁以出口导向增长打破巴基斯坦的繁荣—萧条周期》，正文节选仅包含这一表态，未披露具体政策细节、数字或后续措施。",
+    "importance": "中"
+  },
+  {
+    "source": "ProPakistani",
+    "title": "Jazz Brings Agentic AI to Retail Counters with Launch of Jazz Dost",
+    "url": "https://propakistani.pk/2027/01/01/jazz-brings-agentic-ai-to-retail-counters-with-launch-of-jazz-dost/",
+    "date": "2027-01-01",
+    "summary_zh": "Jazz在其渠道管理与销售应用JazzPoint内推出智能体AI迷你应用Jazz Dost，零售商可通过乌尔都语和英语的语音或文字交互完成交易、管理日常销售并获取客户专属推荐。该应用支持手机充值、预付费套餐销售和后付费账单支付，其AI驱动的Next Best Offers功能可根据客户需求推荐套餐，并向零售商展示潜在佣金、收益、交易记录和促销信息。Jazz GSM总裁Kazim Mujtaba表示，零售网络是数百万巴基斯坦人获取连接和数字服务的核心，将AI引入零售柜台是把全国分销网络的覆盖与智能技术结合。Jazz在巴基斯坦拥有约16万零售合作伙伴，每月促成1600万笔仅限零售渠道的充值，日均交易120万笔。Jazz Dost保留PIN验证授权，旨在降低数字素养门槛，零售商可通过Google Play下载JazzPoint使用。",
+    "importance": "中"
+  },
+  {
+    "source": "TechJuice",
+    "title": "Pakistan’s Trade Deficit Widens 18% to $22.8 Billion in First Half of FY27",
+    "url": "https://www.techjuice.pk/pakistans-trade-deficit-widens-18-to-22-8-billion-in-first-half-of-fy27/",
+    "date": "2027-01-01",
+    "summary_zh": "据Topline Securities数据，巴基斯坦2027财年上半年（2026年7月至12月）【贸易逆差扩大18%至228亿美元】，进口增速持续快于出口。期内进口同比增长16%至399亿美元，出口增长13%至171亿美元。2026年12月单月贸易逆差达42亿美元，同比增11%、环比增4%；当月出口同比增26%至29亿美元，进口增16%至70亿美元。上半年进口较上年同期增加约55亿美元，出口仅增加约20亿美元。报道称，逆差扩大可能加大经常账户和外汇储备压力，因该国进口外汇支出超过出口收入。",
+    "importance": "中"
+  },
+  {
+    "source": "TechJuice",
+    "title": "PTA and NCCIA Raid Illegal Gateway Exchange in Lahore, Arrest Suspect",
+    "url": "https://www.techjuice.pk/pta-and-nccia-raid-illegal-gateway-exchange-in-lahore-arrest-suspect/",
+    "date": "2027-01-01",
+    "summary_zh": "巴基斯坦电信管理局（PTA）与国家网络犯罪调查局（NCCIA）在拉合尔Johar Town联合开展突击行动，打击一处非法网关交换站，并逮捕一名嫌疑人。据PTA称，该非法设施涉嫌非法终止国际通话，还被用于通过非法激活的SIM卡传播欺诈和垃圾短信，短信中含窃取用户个人信息的欺骗性链接。行动中查获【8台非法网关交换设备】、4台笔记本电脑、3台SIM卡读写器、2个存储设备以及【13350张SIM卡】，这些SIM卡分属多家移动运营商。当局已就此立案登记FIR，NCCIA正对案件展开进一步调查。",
+    "importance": "中"
+  },
+  {
     "source": "PTA",
     "title": "PTA Action Leads to Sealing of Mobile Shop Involved in Illegal IMEI Cloning in Muzaffarabad",
     "url": "https://www.pta.gov.pk/category/pta-action-leads-to-sealing-of-mobile-shop-involved-in-illegal-imei-cloning-in-muzaffarabad-331409231-2027-01-01",
@@ -13,7 +77,8 @@
     "url": "https://www.techjuice.pk/ufone-and-telenor-may-soon-become-etisalat-pakistan/",
     "date": "2027-01-01",
     "summary_zh": "据《The News》报道，Ufone与Telenor巴基斯坦已向巴基斯坦电信管理局（PTA）提交新申请，拟以【Etisalat Pakistan】单一品牌在全国提供两家移动服务，PTA正审查该名称的法律层面，尚未作出决定，监管机构消息人士确认已收到申请。此前该公司曾申请更改品牌名称。此次申请是在PTA于【2026年4月2日】就Telenor巴基斯坦并入Pak Telecom Mobile Limited（PTML）发出无异议证明之后提出的；PTML运营Ufone，在Telenor交易前已是PTCL的全资子公司。两家移动业务于【2025年12月31日】PTCL收购Telenor巴基斯坦全部股本后归于同一所有权。若新申请获批，用户将通过一个共享品牌获得目前以两个独立名称销售的服务。",
-    "importance": "高"
+    "importance": "高",
+    "dup_of": "https://propakistani.pk/2027/01/01/ufone-and-telenor-could-soon-become-etisalat-pakistan/"
   },
   {
     "source": "ProPakistani",
